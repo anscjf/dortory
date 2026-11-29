@@ -161,8 +161,9 @@ function housingCompareHomeHeading(column, params) {
   const esc = housingCompareEscape;
   const homeName = column.home ? housingCompareName(column.home) : housingCompareText("missing");
   const condition = column.verified ? "verified" : "unconfirmed";
-  const application = column.home
-    ? housingFitHousingLink(column.home, housingFitProfileFor(params), "apply") : "";
+  const application = column.home && typeof housingFitHousingLink === "function"
+    ? housingFitHousingLink(column.home, housingFitProfileFor(params), "apply")
+    : "#" + housingCompareLink("/apply", params, column.id);
   const actions = column.home ? '<div class="housing-compare-next"><a class="button button-soft" href="' +
     esc(application) + '">' + esc(housingCompareText("apply")) + '</a><a href="#' +
     esc(housingCompareLink("/dashboard",params,column.id)) + '">' + esc(housingCompareText("map")) + ' ↗</a></div>' : "";

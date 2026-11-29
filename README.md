@@ -1,24 +1,28 @@
 # dortory · 도토리
 
-서천에서 일하는 외국인노동자의 주거·통근 상담과 입주 행정 업무를 지원하는 웹 서비스입니다. 랜딩 페이지, 지도 중심 대시보드, 상담·서류 처리 화면과 서버 소스를 함께 관리합니다.
+서천군에서 일하는 외국인 노동자가 체류 기간, 가족 구성, 예산, 출퇴근 조건에 맞춰 집을 비교하고 주거 상담을 신청할 수 있는 서비스입니다. 상담 담당자는 접수부터 입주 확인까지 업무함에서 관리합니다.
 
-## 팀원 시작하기
+[도토리 체험하기](https://dortory-seocheon.vercel.app/)
 
-GitHub 계정에 저장소 접근 권한을 받은 뒤 코드를 내려받습니다.
+## 주요 기능
+
+- 체류 기간·주택 유형·생활 조건을 반영한 집 찾기와 주택 3곳 비교
+- 공개 시간표와 보행망을 활용한 출근·귀가 경로 조회
+- 비교 결과 PDF, 다국어 상담 신청, 담당자용 Excel 내보내기
+- 지역 지원기관·사업 안내와 입주 서류 작성 지원
+
+## 빠른 시작
+
+Node.js 24 이상에서 실행합니다.
 
 ```bash
 git clone https://github.com/anscjf/dortory.git
 cd dortory
-git switch -c feature/my-task
+npm ci
+npm run dev
 ```
 
-작업을 마치면 브랜치를 올리고 Pull Request에서 변경 내용을 검토합니다.
-
-```bash
-git add <수정한 파일>
-git commit -m "변경 내용 설명"
-git push -u origin feature/my-task
-```
+브라우저에서 `http://127.0.0.1:4173`을 엽니다. 로컬 미리보기는 예시 계정, 상담 5건, 주택 3건과 로컬 SQLite를 사용합니다. 공개 자료, 상담 처리, 권한 검사는 `node scripts/dev.mjs --check`로 실행합니다.
 
 ## 프로젝트 구조
 
@@ -45,19 +49,7 @@ git push -u origin feature/my-task
 | `drizzle` | D1 데이터베이스 마이그레이션 |
 | `scripts` | Worker 빌드와 Vercel 소스 준비 |
 | `deployment/vercel` | Vercel API 게이트웨이와 Google 로그인 |
-| `.openai/hosting.json` | 기존 Sites Worker 프로젝트 연결 정보 |
-
-## 화면 미리보기
-
-Node.js 24 이상에서 저장소 루트의 아래 명령을 실행합니다.
-
-```bash
-npm run dev
-```
-
-브라우저에서 `http://127.0.0.1:4173`을 엽니다. 이용자·관리자 화면, 실제 상담 처리와 SQLite 저장을 로컬에서 확인할 수 있습니다. 로컬 미리보기는 예시 계정으로 로그인하며 최초 상담 5건과 주택 3건에 ‘예시’를 표시합니다. 데이터는 `.local/dortory.sqlite`에 보관되며 서버를 다시 시작해도 유지됩니다. 로컬 서버는 127.0.0.1에만 열립니다.
-
-`node scripts/dev.mjs --check`는 별도 메모리 DB에서 마이그레이션·인증·공개 자료·상담 처리 검증을 실행합니다. 실제 Google 로그인과 메일 발송은 배포 환경의 인증 설정을 사용합니다.
+| `.openai/hosting.json` | Sites Worker 데이터베이스 바인딩 |
 
 ## 조사 데이터와 지도
 
@@ -79,15 +71,13 @@ node scripts/import-catalog.mjs
 
 한국어·베트남어·인도네시아어·테툼어·네팔어·크메르어·필리핀어·태국어·영어·중국어를 선택할 수 있습니다. 추가 8개 언어는 기계번역 초안으로, 공개 운영 전 원어민 검수가 필요합니다. 이용자의 상담 안내 PDF는 선택 언어와 한국어를 함께 수록합니다. 관리자는 상담·주택·통근·입주 후 요청을 실제 Excel 파일로 내려받을 수 있으며 조사 자료도 별도 Excel로 저장할 수 있습니다.
 
-화면 개편에서 참고한 13개 서비스의 공개 화면과 적용 내용은 [design-references.md](design-references.md)에 정리했습니다.
-
 생활·지원 화면은 일반 근로자·계절근로자·다문화가족 등의 상황에 따라 기관·사업 안내 15건을 분류합니다. 공식 자료 24건에 대상·연락처·자료 확인일을 연결하고, 상시 상담·사업 참고·모집 종료를 구분합니다. 가족센터 베트남어 통번역, 결혼이민자 교육 사업 이력, 충남노동권익센터, 외국인주민 통합지원콜센터, 119 응급신고 통역 등을 포함합니다. 지원 안내는 한국어·베트남어·영어로 제공되며 다른 화면 언어에서는 영어 안내를 표시합니다.
 
-메인 포구 사진의 원본은 EBS 「한국기행」의 공유마당 제공 자료입니다. [공유마당 원본](https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?menuNo=200018&wrtSn=13064531)
+메인 포구 사진은 한국교육방송공사의 「한국기행_문화_여행_음식_서해포구_서천10_풍경」을 웹 표시용 크기로 줄여 WebP로 변환한 이미지입니다. 원본에는 CC BY가 적용됩니다. [공유마당 원본 및 이용조건](https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?menuNo=200018&wrtSn=13064531)
 
 주택정보 카드에서는 게시 사진과 동일 주소에서 공개된 세대의 사진을 볼 수 있습니다. 사진을 누르면 원본 이미지가, ‘매물 원문’을 누르면 게시 페이지가 열립니다. 촬영 지점이 확인된 건물에는 해당 좌표 방향으로 맞춘 카카오맵 로드뷰를 연결합니다. 여러 동이 하나의 주소를 쓰는 단지는 주소 기준 촬영 지점을 표시합니다.
 
-실제 사진이 없는 카드에는 건물 일러스트가 나타납니다. 그림 아래에서 확인된 로드뷰를 열 수 있으며, 촬영 지점 확인에 필요한 좌표가 없으면 도로명주소 지도를 엽니다.
+실제 사진이 없는 카드에는 건물 일러스트가 나타납니다. 그림 아래에서 확인된 로드뷰를 열 수 있으며, 촬영 지점에 필요한 좌표가 없으면 도로명주소 지도를 엽니다. 서천로 6 인근 미리보기의 출처는 KakaoMap 로드뷰이며 카드에서 촬영 시점과 원본 화면을 확인할 수 있습니다.
 
 주택과 단지의 위치는 OpenStreetMap 기여자와 OpenAddresses에 보관된 행정안전부의 2017년 2월 도로명주소 출입구 자료를 대조했습니다. [OpenStreetMap 출처](https://www.openstreetmap.org/copyright) [OpenAddresses 자료 구성](https://github.com/openaddresses/openaddresses/blob/master/sources/kr/44/provincewide.json)
 
@@ -117,7 +107,7 @@ npm run check:chat
 
 현재 목록·선택 상담·전체 상담을 실제 Excel 파일로 내려받습니다. 운영요약·상담관리·할일목록·기관연계와 분석이 있을 때 상담분석 시트를 포함합니다. 날짜·금액·시간·비율은 계산 가능한 셀이고 미확인은 빈칸입니다. 화면과 동일한 집계 정의, 범위·기준일, 원문 근거와 초안/검토 상태를 제공합니다. Excel 파일을 수정해도 웹 상담에 자동으로 반영되지는 않습니다.
 
-`npm run check:management`, `npm run check:analysis`, `node scripts/dev.mjs --check`로 검증합니다. 분석도 위 서버 키를 사용하며 키에 따라 `ANTHROPIC_WORKSPACE_ID`가 필요할 수 있습니다. 자세한 정의는 [운영관리 문서](docs/admin-management.md)를 참고하세요.
+`npm run check:management`, `npm run check:analysis`, `node scripts/dev.mjs --check`로 검증합니다. 분석도 위 서버 키를 사용하며 키에 따라 `ANTHROPIC_WORKSPACE_ID`가 필요할 수 있습니다.
 
 ## Worker 빌드
 
