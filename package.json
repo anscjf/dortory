@@ -1,0 +1,20 @@
+{
+  "name": "dortory-seocheon",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/dev.mjs",
+    "check:support": "node scripts/check-support.mjs",
+    "check:chat": "node scripts/check-chat.mjs",
+    "check:compare": "node scripts/check-housing-compare.mjs",
+    "check:referrals": "node scripts/check-referrals.mjs",
+    "check:management": "node scripts/check-management-model.mjs && node scripts/check-management.mjs && node scripts/check-management-export.mjs",
+    "check:management:ui": "node scripts/check-case-management-ui.mjs",
+    "check:analysis": "node scripts/check-intake-analysis.mjs",
+    "check:analysis:ui": "node scripts/check-intake-analysis-ui.mjs"
+  },
+  "devDependencies": {
+    "proj4": "^2.23.0"
+  }
+}

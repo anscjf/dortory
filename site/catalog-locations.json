@@ -1,0 +1,548 @@
+{
+  "asOf": "2026-11-22",
+  "crs": "EPSG:4326",
+  "attribution": "© OpenStreetMap contributors; SGIS 기반 행정경계",
+  "stations": [
+    {
+      "id": "janghang",
+      "name": "장항역",
+      "line": "장항선",
+      "lon": 126.7153815,
+      "lat": 36.0400309,
+      "point": [
+        126.7153815,
+        36.0400309
+      ],
+      "precision": "station",
+      "source": "OpenStreetMap 철도역 대표점",
+      "sourceUrl": "https://www.openstreetmap.org/node/368637537"
+    },
+    {
+      "id": "seocheon",
+      "name": "서천역",
+      "line": "장항선",
+      "lon": 126.7084727,
+      "lat": 36.0821954,
+      "point": [
+        126.7084727,
+        36.0821954
+      ],
+      "precision": "station",
+      "source": "OpenStreetMap 철도역 대표점",
+      "sourceUrl": "https://www.openstreetmap.org/node/10165830852"
+    },
+    {
+      "id": "pangyo",
+      "name": "판교역",
+      "line": "장항선",
+      "lon": 126.6798745,
+      "lat": 36.1556495,
+      "point": [
+        126.6798745,
+        36.1556495
+      ],
+      "precision": "station",
+      "source": "OpenStreetMap 철도역 대표점",
+      "sourceUrl": "https://www.openstreetmap.org/node/368636598"
+    }
+  ],
+  "areas": [
+    {
+      "id": "janghang",
+      "name": "장항읍",
+      "lon": 126.6881558,
+      "lat": 36.0224557,
+      "point": [
+        126.6881558,
+        36.0224557
+      ],
+      "precision": "area-center",
+      "source": "SGIS 기반 읍·면 경계의 도형 내부 대표점",
+      "sourceUrl": "https://github.com/vuski/admdongkor/tree/d5d5a821c8de6cc337d47eeca604d7af76271c9b/ver20261001"
+    },
+    {
+      "id": "market",
+      "name": "서천읍",
+      "lon": 126.6960713,
+      "lat": 36.0857894,
+      "point": [
+        126.6960713,
+        36.0857894
+      ],
+      "precision": "area-center",
+      "source": "SGIS 기반 읍·면 경계의 도형 내부 대표점",
+      "sourceUrl": "https://github.com/vuski/admdongkor/tree/d5d5a821c8de6cc337d47eeca604d7af76271c9b/ver20261001"
+    },
+    {
+      "id": "maseo",
+      "name": "마서면",
+      "lon": 126.6990133,
+      "lat": 36.045212,
+      "point": [
+        126.6990133,
+        36.045212
+      ],
+      "precision": "area-center",
+      "source": "SGIS 기반 읍·면 경계의 도형 내부 대표점",
+      "sourceUrl": "https://github.com/vuski/admdongkor/tree/d5d5a821c8de6cc337d47eeca604d7af76271c9b/ver20261001"
+    },
+    {
+      "id": "hwayang",
+      "name": "화양면",
+      "lon": 126.7915928,
+      "lat": 36.0514749,
+      "point": [
+        126.7915928,
+        36.0514749
+      ],
+      "precision": "area-center",
+      "source": "SGIS 기반 읍·면 경계의 도형 내부 대표점",
+      "sourceUrl": "https://github.com/vuski/admdongkor/tree/d5d5a821c8de6cc337d47eeca604d7af76271c9b/ver20261001"
+    },
+    {
+      "id": "gisan",
+      "name": "기산면",
+      "lon": 126.7652753,
+      "lat": 36.076692,
+      "point": [
+        126.7652753,
+        36.076692
+      ],
+      "precision": "area-center",
+      "source": "SGIS 기반 읍·면 경계의 도형 내부 대표점",
+      "sourceUrl": "https://github.com/vuski/admdongkor/tree/d5d5a821c8de6cc337d47eeca604d7af76271c9b/ver20261001"
+    },
+    {
+      "id": "hansan",
+      "name": "한산면",
+      "lon": 126.8147394,
+      "lat": 36.0889098,
+      "point": [
+        126.8147394,
+        36.0889098
+      ],
+      "precision": "area-center",
+      "source": "SGIS 기반 읍·면 경계의 도형 내부 대표점",
+      "sourceUrl": "https://github.com/vuski/admdongkor/tree/d5d5a821c8de6cc337d47eeca604d7af76271c9b/ver20261001"
+    },
+    {
+      "id": "masan",
+      "name": "마산면",
+      "lon": 126.7861768,
+      "lat": 36.1395496,
+      "point": [
+        126.7861768,
+        36.1395496
+      ],
+      "precision": "area-center",
+      "source": "SGIS 기반 읍·면 경계의 도형 내부 대표점",
+      "sourceUrl": "https://github.com/vuski/admdongkor/tree/d5d5a821c8de6cc337d47eeca604d7af76271c9b/ver20261001"
+    },
+    {
+      "id": "sicho",
+      "name": "시초면",
+      "lon": 126.7605224,
+      "lat": 36.1198019,
+      "point": [
+        126.7605224,
+        36.1198019
+      ],
+      "precision": "area-center",
+      "source": "SGIS 기반 읍·면 경계의 도형 내부 대표점",
+      "sourceUrl": "https://github.com/vuski/admdongkor/tree/d5d5a821c8de6cc337d47eeca604d7af76271c9b/ver20261001"
+    },
+    {
+      "id": "munsan",
+      "name": "문산면",
+      "lon": 126.7427139,
+      "lat": 36.1465695,
+      "point": [
+        126.7427139,
+        36.1465695
+      ],
+      "precision": "area-center",
+      "source": "SGIS 기반 읍·면 경계의 도형 내부 대표점",
+      "sourceUrl": "https://github.com/vuski/admdongkor/tree/d5d5a821c8de6cc337d47eeca604d7af76271c9b/ver20261001"
+    },
+    {
+      "id": "pangyo",
+      "name": "판교면",
+      "lon": 126.6785367,
+      "lat": 36.1562774,
+      "point": [
+        126.6785367,
+        36.1562774
+      ],
+      "precision": "area-center",
+      "source": "SGIS 기반 읍·면 경계의 도형 내부 대표점",
+      "sourceUrl": "https://github.com/vuski/admdongkor/tree/d5d5a821c8de6cc337d47eeca604d7af76271c9b/ver20261001"
+    },
+    {
+      "id": "jongcheon",
+      "name": "종천면",
+      "lon": 126.6553413,
+      "lat": 36.1059988,
+      "point": [
+        126.6553413,
+        36.1059988
+      ],
+      "precision": "area-center",
+      "source": "SGIS 기반 읍·면 경계의 도형 내부 대표점",
+      "sourceUrl": "https://github.com/vuski/admdongkor/tree/d5d5a821c8de6cc337d47eeca604d7af76271c9b/ver20261001"
+    },
+    {
+      "id": "biin",
+      "name": "비인면",
+      "lon": 126.6089025,
+      "lat": 36.1369138,
+      "point": [
+        126.6089025,
+        36.1369138
+      ],
+      "precision": "area-center",
+      "source": "SGIS 기반 읍·면 경계의 도형 내부 대표점",
+      "sourceUrl": "https://github.com/vuski/admdongkor/tree/d5d5a821c8de6cc337d47eeca604d7af76271c9b/ver20261001"
+    },
+    {
+      "id": "seomyeon",
+      "name": "서면",
+      "lon": 126.5535734,
+      "lat": 36.1616882,
+      "point": [
+        126.5535734,
+        36.1616882
+      ],
+      "precision": "area-center",
+      "source": "SGIS 기반 읍·면 경계의 도형 내부 대표점",
+      "sourceUrl": "https://github.com/vuski/admdongkor/tree/d5d5a821c8de6cc337d47eeca604d7af76271c9b/ver20261001"
+    }
+  ],
+  "homes": {
+    "apt-1": {
+      "name": "한국중부발전㈜ 신서천발전본부 사원아파트",
+      "address": "충청남도 서천군 서면 춘장대로 130",
+      "point": null,
+      "lat": null,
+      "lon": null,
+      "precision": null,
+      "source": null,
+      "sourceUrl": null
+    },
+    "apt-2": {
+      "name": "남부주택",
+      "address": "충청남도 서천군 서천읍 서천로 115-2",
+      "point": [
+        126.6868599,
+        36.0781746
+      ],
+      "lat": 36.0781746,
+      "lon": 126.6868599,
+      "precision": "complex",
+      "source": "OpenStreetMap / Nominatim 명칭 일치",
+      "sourceUrl": "https://www.openstreetmap.org/way/482685070"
+    },
+    "apt-3": {
+      "name": "영흥맨션",
+      "address": "충청남도 서천군 장항읍 신창서로 64",
+      "point": null,
+      "lat": null,
+      "lon": null,
+      "precision": null,
+      "source": null,
+      "sourceUrl": null
+    },
+    "apt-4": {
+      "name": "명기주택 가동",
+      "address": "충청남도 서천군 장항읍 장항로201번길 46",
+      "point": null,
+      "lat": null,
+      "lon": null,
+      "precision": null,
+      "source": null,
+      "sourceUrl": null
+    },
+    "apt-5": {
+      "name": "서천화력사원사택",
+      "address": "충청남도 서천군 서천읍 서천로200번길 1",
+      "point": null,
+      "lat": null,
+      "lon": null,
+      "precision": null,
+      "source": null,
+      "sourceUrl": null
+    },
+    "apt-6": {
+      "name": "제일아파트",
+      "address": "충청남도 서천군 서천읍 충절로29번길 16",
+      "point": null,
+      "lat": null,
+      "lon": null,
+      "precision": null,
+      "source": null,
+      "sourceUrl": null
+    },
+    "apt-7": {
+      "name": "신흥아파트",
+      "address": "충청남도 서천군 장항읍 신창서로 81",
+      "point": [
+        126.6868769,
+        36.0163371
+      ],
+      "lat": 36.0163371,
+      "lon": 126.6868769,
+      "precision": "complex",
+      "source": "OpenStreetMap / Nominatim 명칭 일치",
+      "sourceUrl": "https://www.openstreetmap.org/way/469917374"
+    },
+    "apt-8": {
+      "name": "금강아파트",
+      "address": "충청남도 서천군 장항읍 성화로 194",
+      "point": null,
+      "lat": null,
+      "lon": null,
+      "precision": null,
+      "source": null,
+      "sourceUrl": null
+    },
+    "apt-9": {
+      "name": "정원아파트",
+      "address": "충청남도 서천군 서천읍 사곡로75번길 7",
+      "point": [
+        126.6913926,
+        36.0845803
+      ],
+      "lat": 36.0845803,
+      "lon": 126.6913926,
+      "precision": "complex",
+      "source": "OpenStreetMap / Nominatim 명칭 일치",
+      "sourceUrl": "https://www.openstreetmap.org/way/482691614"
+    },
+    "apt-10": {
+      "name": "LS메탈사원아파트",
+      "address": "충청남도 서천군 장항읍 화송길 40",
+      "point": null,
+      "lat": null,
+      "lon": null,
+      "precision": null,
+      "source": null,
+      "sourceUrl": null
+    },
+    "apt-11": {
+      "name": "임해아파트",
+      "address": "충청남도 서천군 장항읍 장항공단길10번길 42",
+      "point": null,
+      "lat": null,
+      "lon": null,
+      "precision": null,
+      "source": null,
+      "sourceUrl": null
+    },
+    "apt-12": {
+      "name": "천산아파트",
+      "address": "충청남도 서천군 마서면 장서로 493",
+      "point": [
+        126.7063279,
+        36.0449582
+      ],
+      "lat": 36.0449582,
+      "lon": 126.7063279,
+      "precision": "complex",
+      "source": "OpenStreetMap / Nominatim 명칭 일치",
+      "sourceUrl": "https://www.openstreetmap.org/way/1107386750"
+    },
+    "apt-13": {
+      "name": "신영골든빌아파트",
+      "address": "충청남도 서천군 서천읍 사곡로 12-16",
+      "point": [
+        126.6848769,
+        36.0828825
+      ],
+      "lat": 36.0828825,
+      "lon": 126.6848769,
+      "precision": "complex",
+      "source": "OpenStreetMap 기명 도형 내부 대표점 (기존 GIS 원본)",
+      "sourceUrl": "https://www.openstreetmap.org/way/482683484"
+    },
+    "apt-14": {
+      "name": "서천클래시움아파트",
+      "address": "충청남도 서천군 서천읍 사곡로75번길 6",
+      "point": [
+        126.692822,
+        36.0842212
+      ],
+      "lat": 36.0842212,
+      "lon": 126.692822,
+      "precision": "complex",
+      "source": "OpenStreetMap / Nominatim 명칭 일치",
+      "sourceUrl": "https://www.openstreetmap.org/way/482683478"
+    },
+    "apt-15": {
+      "name": "천산스카이빌1차아파트",
+      "address": "충청남도 서천군 서천읍 서천로143번길 51",
+      "point": null,
+      "lat": null,
+      "lon": null,
+      "precision": null,
+      "source": null,
+      "sourceUrl": null
+    },
+    "apt-16": {
+      "name": "서천사곡휴먼시아아파트",
+      "address": "충청남도 서천군 서천읍 사곡로 17",
+      "point": [
+        126.6855626,
+        36.0847929
+      ],
+      "lat": 36.0847929,
+      "lon": 126.6855626,
+      "precision": "complex",
+      "source": "OpenStreetMap / Nominatim 명칭 일치",
+      "sourceUrl": "https://www.openstreetmap.org/way/482680791"
+    },
+    "apt-17": {
+      "name": "장항원수휴먼시아아파트",
+      "address": "충청남도 서천군 장항읍 장항로 285",
+      "point": null,
+      "lat": null,
+      "lon": null,
+      "precision": null,
+      "source": null,
+      "sourceUrl": null
+    },
+    "apt-18": {
+      "name": "천산스카이빌2차아파트",
+      "address": "충청남도 서천군 서천읍 서천로131번길 33-3",
+      "point": null,
+      "lat": null,
+      "lon": null,
+      "precision": null,
+      "source": null,
+      "sourceUrl": null
+    },
+    "apt-19": {
+      "name": "서천종천휴먼시아아파트",
+      "address": "충청남도 서천군 종천면 충서로302번길 88-34",
+      "point": null,
+      "lat": null,
+      "lon": null,
+      "precision": null,
+      "source": null,
+      "sourceUrl": null
+    },
+    "apt-20": {
+      "name": "골든팰리스아파트",
+      "address": "충청남도 서천군 장항읍 장서로 63",
+      "point": null,
+      "lat": null,
+      "lon": null,
+      "precision": null,
+      "source": null,
+      "sourceUrl": null
+    },
+    "apt-21": {
+      "name": "장항천산스카이빌아파트",
+      "address": "충청남도 서천군 장항읍 장산로 407",
+      "point": null,
+      "lat": null,
+      "lon": null,
+      "precision": null,
+      "source": null,
+      "sourceUrl": null
+    },
+    "apt-22": {
+      "name": "천산스카이빌3차아파트",
+      "address": "충청남도 서천군 서천읍 사곡로 8",
+      "point": [
+        126.6835181,
+        36.0834292
+      ],
+      "lat": 36.0834292,
+      "lon": 126.6835181,
+      "precision": "complex",
+      "source": "OpenStreetMap 기명 도형 내부 대표점 (기존 GIS 원본)",
+      "sourceUrl": "https://www.openstreetmap.org/way/482683485"
+    },
+    "apt-23": {
+      "name": "장항더포레아파트",
+      "address": "충청남도 서천군 장항읍 장서로 77",
+      "point": null,
+      "lat": null,
+      "lon": null,
+      "precision": null,
+      "source": null,
+      "sourceUrl": null
+    },
+    "apt-24": {
+      "name": "서천코아루천년가아파트",
+      "address": "충청남도 서천군 서천읍 대백제로 1042-41",
+      "point": [
+        126.6841747,
+        36.0860157
+      ],
+      "lat": 36.0860157,
+      "lon": 126.6841747,
+      "precision": "complex",
+      "source": "OpenStreetMap / Nominatim 명칭 일치",
+      "sourceUrl": "https://www.openstreetmap.org/way/1455036424"
+    },
+    "apt-25": {
+      "name": "장항이테크더리브아파트",
+      "address": "충청남도 서천군 장항읍 성화로 156",
+      "point": [
+        126.7004099,
+        36.0153148
+      ],
+      "lat": 36.0153148,
+      "lon": 126.7004099,
+      "precision": "complex",
+      "source": "OpenStreetMap / Nominatim 명칭 일치",
+      "sourceUrl": "https://www.openstreetmap.org/way/1107300860"
+    },
+    "apt-26": {
+      "name": "서천장항LH1단지아파트",
+      "address": "충청남도 서천군 장항읍 장항산단1길 60",
+      "point": [
+        126.669799,
+        36.0394888
+      ],
+      "lat": 36.0394888,
+      "lon": 126.669799,
+      "precision": "complex",
+      "source": "OpenStreetMap / Nominatim 명칭 일치",
+      "sourceUrl": "https://www.openstreetmap.org/way/985048414"
+    },
+    "apt-27": {
+      "name": "장항성주LH천년나무아파트",
+      "address": "충청남도 서천군 장항읍 성주새길 8",
+      "point": [
+        126.7030945,
+        36.0102646
+      ],
+      "lat": 36.0102646,
+      "lon": 126.7030945,
+      "precision": "complex",
+      "source": "OpenStreetMap / Nominatim 명칭 일치",
+      "sourceUrl": "https://www.openstreetmap.org/way/1110203462"
+    },
+    "apt-28": {
+      "name": "꿈비채아파트",
+      "address": "충청남도 서천군 서천읍 충절로109번길 13",
+      "point": null,
+      "lat": null,
+      "lon": null,
+      "precision": null,
+      "source": null,
+      "sourceUrl": null
+    },
+    "apt-29": {
+      "name": "루지움더스튜디오 서천",
+      "address": "충청남도 서천군 서천읍 화금서길 38",
+      "point": null,
+      "lat": null,
+      "lon": null,
+      "precision": null,
+      "source": null,
+      "sourceUrl": null
+    }
+  }
+}

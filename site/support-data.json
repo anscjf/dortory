@@ -1,0 +1,2495 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-23",
+  "profiles": [
+    {
+      "id": "worker",
+      "label": {
+        "ko": "일반 외국인근로자",
+        "vi": "Lao động nước ngoài",
+        "en": "Foreign worker"
+      }
+    },
+    {
+      "id": "seasonal",
+      "label": {
+        "ko": "농어업 계절근로자",
+        "vi": "Lao động thời vụ",
+        "en": "Seasonal worker"
+      }
+    },
+    {
+      "id": "family",
+      "label": {
+        "ko": "결혼이민자·다문화가족",
+        "vi": "Gia đình đa văn hóa",
+        "en": "Marriage immigrant / multicultural family"
+      }
+    },
+    {
+      "id": "other",
+      "label": {
+        "ko": "그 외 외국인주민",
+        "vi": "Cư dân nước ngoài khác",
+        "en": "Other foreign resident"
+      }
+    }
+  ],
+  "topics": [
+    {
+      "id": "housing",
+      "label": {
+        "ko": "숙소·입주",
+        "vi": "Chỗ ở",
+        "en": "Housing"
+      }
+    },
+    {
+      "id": "work",
+      "label": {
+        "ko": "일터·임금·권리",
+        "vi": "Việc làm và quyền lợi",
+        "en": "Work and rights"
+      }
+    },
+    {
+      "id": "language",
+      "label": {
+        "ko": "통역·한국어",
+        "vi": "Phiên dịch và tiếng Hàn",
+        "en": "Language"
+      }
+    },
+    {
+      "id": "stay",
+      "label": {
+        "ko": "체류·생활행정",
+        "vi": "Cư trú và hành chính",
+        "en": "Immigration and daily administration"
+      }
+    },
+    {
+      "id": "family",
+      "label": {
+        "ko": "가족·정착",
+        "vi": "Gia đình và ổn định cuộc sống",
+        "en": "Family and settlement"
+      }
+    },
+    {
+      "id": "health",
+      "label": {
+        "ko": "건강·의료",
+        "vi": "Sức khỏe và y tế",
+        "en": "Health care"
+      }
+    },
+    {
+      "id": "transport",
+      "label": {
+        "ko": "교통",
+        "vi": "Đi lại",
+        "en": "Transport"
+      }
+    },
+    {
+      "id": "safety",
+      "label": {
+        "ko": "응급·안전",
+        "vi": "Khẩn cấp và an toàn",
+        "en": "Emergency and safety"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "cn-plan-2026",
+      "title": "제4차 외국인정책 기본계획 2026년 시행계획 - 충청남도",
+      "publisher": "충청남도, 법무부 출입국·외국인정책본부 공개",
+      "publishedAt": null,
+      "url": "https://www.cppb.go.kr/bbs/immigration/226/493587/download.do",
+      "kind": "plan",
+      "locator": "인쇄 p15–18·294–301 / PDF 23–26·302–309쪽",
+      "checkedAt": "2026-11-22",
+      "summary": {
+        "ko": "2026년 충남 시행계획은 서천의 어업 계절근로와 외국인노동자 고충상담·통번역·한글교실 지원을 다룬다. 광역 쉼터는 천안·당진 소재이며 이직 후 구직 중인 고용허가제 근로자 등 대상 제한이 있다. 계획·운영예산은 현재 모집이나 개인 지급액을 뜻하지 않는다.",
+        "vi": "Kế hoạch năm 2026 có hỗ trợ lao động thời vụ thủy sản, tư vấn lao động, phiên dịch và tiếng Hàn tại Seocheon. Nhà tạm trú ở Cheonan và Dangjin có điều kiện riêng cho lao động EPS đang tìm việc sau khi đổi nơi làm việc. Kế hoạch không phải thông báo tuyển hoặc trợ cấp cá nhân.",
+        "en": "The 2026 plan covers fisheries seasonal work and worker counseling, interpretation and Korean classes in Seocheon. Shelters are in Cheonan and Dangjin with conditions for EPS workers seeking a new job. A plan or operating budget is not an open application or personal cash benefit."
+      },
+      "dateLabel": "2026년 시행계획",
+      "tags": "서천 노동고충 임금체불 한국어교육 통역 쉼터 천안 당진 어업 계절근로"
+    },
+    {
+      "id": "seasonal-ordinance",
+      "title": "서천군 외국인 계절근로자 지원에 관한 조례",
+      "publisher": "서천군 / 행정안전부 자치법규정보시스템",
+      "publishedAt": "2023-08-10",
+      "url": "https://www.elis.go.kr/alrpop/alrDtlsPop?alrNo=44770143415004&histNo=001",
+      "kind": "ordinance",
+      "locator": "제4조, 제7-10조",
+      "checkedAt": "2026-11-22",
+      "summary": {
+        "ko": "서천군 계절근로자 조례는 사전교육, 숙소 점검, 관계기관 연락망과 통역·번역 등 지원 근거를 둔다. 예산 범위의 지원 근거이며 근로자에게 자동 지급하거나 모집 중이라는 뜻은 아니다. 어업 계절근로 담당은 수산자원과 041-950-4414로 안내되어 있다.",
+        "vi": "Quy định Seocheon đề cập đào tạo trước khi làm việc, kiểm tra chỗ ở, liên hệ cơ quan và hỗ trợ phiên dịch. Đây là cơ sở chính sách trong phạm vi ngân sách, không phải trợ cấp tự động hay thông báo tuyển. Đầu mối thủy sản: 041-950-4414.",
+        "en": "The Seocheon ordinance covers pre-work education, accommodation checks, agency contacts and interpretation support within the available budget. It does not guarantee a payment or an open recruitment. The fisheries department contact is 041-950-4414."
+      },
+      "tags": "서천 계절근로 사전교육 입국 숙소 지도점검 통번역 수산자원과"
+    },
+    {
+      "id": "resident-ordinance",
+      "title": "서천군 거주외국인 지원 조례",
+      "publisher": "서천군 / 행정안전부 자치법규정보시스템",
+      "publishedAt": "2023-06-09",
+      "url": "https://www.elis.go.kr/alrpop/alrDtlsPop?alrNo=44770138393001&histNo=010",
+      "kind": "ordinance",
+      "locator": "제2조, 제5-6조",
+      "checkedAt": "2026-11-22",
+      "summary": {
+        "ko": "서천군 거주외국인 지원 조례는 한국어·기초생활 적응교육, 고충·생활·법률·취업상담 등 지원 범위를 정한다. 조례의 정의와 실제 사업별 지원대상은 구분해야 하며, 거주기간만으로 지원 자격이 결정되지 않는다.",
+        "vi": "Quy định hỗ trợ cư dân nước ngoài tại Seocheon bao gồm tiếng Hàn, thích nghi đời sống và tư vấn sinh hoạt, pháp luật, việc làm. Điều kiện từng chương trình cần xác nhận riêng; thời gian cư trú không tự quyết định quyền tham gia.",
+        "en": "The resident-support ordinance covers Korean and settlement education and life, legal and employment counseling. Each program has its own eligibility; residence duration alone does not establish entitlement."
+      },
+      "tags": "서천 거주외국인 지원범위 한국어 생활 법률 취업 상담"
+    },
+    {
+      "id": "dorm-facility-2026",
+      "title": "외국인근로자 고용사업장 기숙사 최초등록 - 외국인 기숙사 시설표 및 사진 안내",
+      "publisher": "고용노동부 통영지청 지역협력과",
+      "publishedAt": "2026-07-15",
+      "url": "https://www.moel.go.kr/local/tongyeong/info/dataroom/view.do?bbs_seq=20260700581",
+      "kind": "guide",
+      "locator": "첨부1쪽 사진안내 및2-3쪽 시설표",
+      "checkedAt": "2026-11-22",
+      "summary": {
+        "ko": "2026년 고용노동부 기숙사 시설표 안내는 건축물대장·계약서와 소화기·화재감지기, 침실·화장실·욕실 잠금, 냉난방·환기·수납 등 사진 확인 항목을 제시한다. 사업장 기숙사 확인표의 참고 근거이며 통영의 제출처를 서천 접수처로 사용하지 않는다. 체크 완료는 적법 인증이 아니다.",
+        "vi": "Hướng dẫn ký túc xá năm 2026 nêu giấy tờ nhà ở và kiểm tra bình chữa cháy, đầu báo cháy, khóa phòng ngủ/nhà vệ sinh/phòng tắm, điều hòa, sưởi, thông gió và chỗ cất đồ. Đây là tài liệu tham khảo cho ký túc xá doanh nghiệp; không dùng đầu mối Tongyeong cho Seocheon. Hoàn thành kiểm tra không phải chứng nhận pháp lý.",
+        "en": "The 2026 employer-dormitory guidance lists building and lease documents, extinguishers and detectors, bedroom/toilet/bathroom locks, heating, cooling, ventilation and storage. Use it as a preparation reference, not legal certification. Tongyeong submission contacts do not serve Seocheon."
+      },
+      "tags": "기숙사 시설표 숙소 점검 소화기 화재감지기 잠금장치 냉난방 환기"
+    },
+    {
+      "id": "dorm-law",
+      "title": "근로기준법 시행령 제55조·제58조의2",
+      "publisher": "법제처 국가법령정보센터 / 고용노동부",
+      "publishedAt": null,
+      "url": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=00&joNo=0055&lsiSeq=270551&urlMode=lsScJoRltInfoR",
+      "kind": "law",
+      "locator": "제55조·제58조의2 / 2025-10-23 시행본",
+      "checkedAt": "2026-11-22",
+      "summary": {
+        "ko": "확인한 2025-10-23 시행본 제55조와 제58조의2는 사업장 기숙사의 화장실·목욕, 채광·환기, 냉난방·화재예방, 잠금장치와 개인용품 수납 등을 다룬다. 사업장 기숙사 기준이므로 모든 임대주택에 일률적으로 적용하거나 앱에서 법적 적합성을 판정하지 않는다.",
+        "vi": "Bản có hiệu lực ngày 23-10-2025 quy định một số điều kiện của ký túc xá doanh nghiệp: vệ sinh, thông gió, sưởi/làm mát, phòng cháy, khóa và cất đồ. Không áp dụng như chứng nhận pháp lý cho mọi nhà thuê.",
+        "en": "The reviewed version effective 2025-10-23 addresses employer-dormitory sanitation, ventilation, heating/cooling, fire prevention, locks and storage. It is not a universal rental-home standard or an app-issued legal certification."
+      },
+      "dateLabel": "2025-10-23 시행본",
+      "tags": "사업장 기숙사 시설기준 잠금장치 수납"
+    },
+    {
+      "id": "mafra-coops-2026",
+      "title": "공공형 계절근로 대폭 확대하여 농가 일손부족 해결한다 - 2026년 운영농협 선정현황",
+      "publisher": "농림축산식품부 농업경영정책과",
+      "publishedAt": "2025-12-16",
+      "url": "https://www.mafra.go.kr/bbs/home/792/592697/download.do",
+      "kind": "plan",
+      "locator": "본문1-2쪽, 선정현황4쪽",
+      "checkedAt": "2026-11-22",
+      "summary": {
+        "ko": "농림축산식품부의 2026년 공공형 계절근로 운영농협 명단에 서천 동서천농협이 포함된다. 농협이 근로자를 고용해 농작업을 지원하는 방식이며 숙소·운송과 안전교육 등을 고려한다. 선정 사실만으로 현재 구인·숙소 예약 가능 여부를 알 수 없다.",
+        "vi": "Danh sách đơn vị vận hành lao động thời vụ công năm 2026 có Dongseocheon Nonghyup. Hợp tác xã thuê lao động để hỗ trợ công việc nông nghiệp. Việc được chọn không có nghĩa hiện đang tuyển hoặc còn chỗ ở.",
+        "en": "Dongseocheon Nonghyup appears in the 2026 public seasonal-work operator list. Cooperatives employ workers to support farm work. Selection does not establish a current job opening or available accommodation."
+      },
+      "tags": "서천 동서천농협 농업 공공형 계절근로 숙소 운송 사전교육"
+    },
+    {
+      "id": "family-guide",
+      "title": "서천군 가족센터 공식 홈페이지",
+      "publisher": "서천군 가족센터 / 한국건강가정진흥원",
+      "publishedAt": null,
+      "url": "https://seocheon.familynet.or.kr/center/index.do",
+      "kind": "service",
+      "locator": "공식 안내 본문",
+      "checkedAt": "2026-11-22",
+      "summary": {
+        "ko": "서천군 가족센터 공식 홈페이지의 대표전화는 041-953-1911, 주소는 서천읍 서문로 38 가족누리센터 2층이다. 한국어교육 등 프로그램이 게시되어 있으나 각 프로그램의 대상·운영 여부는 별도로 확인해야 한다.",
+        "vi": "Trang chính thức của Trung tâm Gia đình Seocheon ghi 041-953-1911, tầng 2 Family Nuri Center, 38 Seomun-ro. Có các chương trình tiếng Hàn; cần xác nhận đối tượng và tình trạng từng chương trình.",
+        "en": "The official Seocheon Family Center site lists 041-953-1911 and the second floor of Family Nuri Center, 38 Seomun-ro. Program eligibility and current availability need separate confirmation."
+      },
+      "tags": "서천군 가족센터 연락처 한국어 프로그램 대상 문의"
+    },
+    {
+      "id": "family-programs",
+      "title": "서천군 가족센터 프로그램신청 목록 (2페이지)",
+      "publisher": "서천군 가족센터",
+      "publishedAt": null,
+      "url": "https://seocheon.familynet.or.kr/center/lay1/program/S295T322C451/recruitReceipt/list.do?cpage=2&rows=5",
+      "kind": "service",
+      "locator": "2026년 프로그램 목록 / 행사기간·접수기간 별도 확인",
+      "checkedAt": "2026-11-22",
+      "summary": {
+        "ko": "공식 목록에는 2026년 한국어 통합·중급반과 결혼이민자 역량강화교육이 게시되어 있다. 결혼이민자 교육은 행사 종료가 11월21일인데 신청 종료가 11월30일로 표시되어 날짜가 다르다. 11월22일 기준 이 행사를 모집 중으로 안내하지 않고 대상·남은 일정은 센터에 문의하도록 한다.",
+        "vi": "Danh sách chính thức có lớp tiếng Hàn năm 2026. Một khóa dành cho người nhập cư kết hôn ghi ngày kết thúc học 21-11 nhưng hạn đăng ký 30-11. Từ 22-11 không coi khóa này là đang mở; hỏi trung tâm về đối tượng và lịch còn lại.",
+        "en": "The 2026 Korean-class list includes a marriage-immigrant course whose event ends on November 21 while the application deadline says November 30. As of November 22 it must not be treated as an open event. Ask the center about eligible courses and remaining sessions."
+      },
+      "tags": "서천 한국어교실 통합반 중급반 결혼이민자 모집 종료 행사기간"
+    },
+    {
+      "id": "family-scope",
+      "title": "가족센터 사업 소개",
+      "publisher": "한국건강가정진흥원 / 성평등가족부",
+      "publishedAt": null,
+      "url": "https://seocheon.familynet.or.kr/web/lay1/S1T296C337/contents.do",
+      "kind": "guide",
+      "locator": "공식 안내 본문",
+      "checkedAt": "2026-11-22",
+      "summary": {
+        "ko": "가족센터 공통 사업 소개는 여러 가족 형태와 1인가구의 가족상담·교육·문화 및 사례관리를 설명한다. 전국 공통 사업체계이며 서천 특정 프로그램의 통역이나 지원 자격을 보장하지 않는다. 가족상담과 전문 노동상담은 구분한다.",
+        "vi": "Giới thiệu chung của hệ thống trung tâm gia đình bao gồm tư vấn, giáo dục, văn hóa và quản lý trường hợp cho nhiều kiểu gia đình, kể cả hộ một người. Không tự xác nhận điều kiện dịch vụ cụ thể tại Seocheon hoặc thay thế tư vấn lao động.",
+        "en": "The national family-center service outline includes counseling, education, culture and case management for varied family types and one-person households. It does not establish eligibility for a specific Seocheon service or replace labor counseling."
+      },
+      "tags": "가족센터 가족상담 1인가구 다문화 지원대상 전국 공통 안내"
+    },
+    {
+      "id": "1345",
+      "title": "Immigration Contact Center (1345)",
+      "publisher": "법무부 출입국·외국인정책본부",
+      "publishedAt": null,
+      "url": "https://www.immigration.go.kr/immigration_eng/1862/subview.do",
+      "kind": "service",
+      "locator": "공식 안내 본문",
+      "checkedAt": "2026-11-22",
+      "summary": {
+        "ko": "1345는 출입국·체류와 생활행정 상담, 관련 기관 및 외국인 마을변호사 제도와의 3자 통역을 안내한다. 평일 09~22시이며 18시 이후는 한국어·영어·중국어만 지원한다. 다른 언어는 주간 상담을 준비하고 실제 연결은 전화 안내에 따른다.",
+        "vi": "1345 tư vấn xuất nhập cảnh, cư trú, sinh hoạt hành chính và phiên dịch ba bên. Giờ ngày thường 09:00–22:00; sau 18:00 chỉ có tiếng Hàn, Anh, Trung. Với tiếng Việt hãy chuẩn bị gọi ban ngày và làm theo hướng dẫn điện thoại.",
+        "en": "1345 offers immigration and everyday administrative guidance and three-party interpretation. Weekday hours are 09:00–22:00; after 18:00 only Korean, English and Chinese are supported. Plan daytime calls for other languages and follow the phone instructions."
+      },
+      "tags": "1345 출입국 체류 생활행정 통역 평일 상담 야간 언어제한"
+    },
+    {
+      "id": "1345-rights",
+      "title": "Ministry of Justice Launches 1345 Call Center, Press 1 for Foreign Human Rights Violations",
+      "publisher": "법무부 이민자권익보호과",
+      "publishedAt": "2026-07-13",
+      "url": "https://www.immigration.go.kr/bbs/immigration_eng/229/608451/artclView.do",
+      "kind": "service",
+      "locator": "2026-07-13 보도자료 / 2026-05-27 운영 개시",
+      "checkedAt": "2026-11-22",
+      "summary": {
+        "ko": "법무부는 2026-05-27부터 1345 연결 후 1번으로 외국인 인권침해 상담·신고를 지원한다고 7월13일 발표했다. 임금체불·폭행·성희롱·여권압수·강제노동 등 사안에 따라 관계기관에 연계하며 E-8·E-9·E-10 등을 안내한다. 신고가 곧 구제 확정을 뜻하지 않는다.",
+        "vi": "Thông báo Bộ Tư pháp ngày 13-07-2026 hướng dẫn từ 27-05 gọi 1345 rồi bấm 1 để tư vấn/báo cáo xâm phạm quyền: nợ lương, bạo lực, quấy rối, giữ hộ chiếu hoặc cưỡng bức lao động. Có thể chuyển cơ quan liên quan; kết quả xử lý không được bảo đảm trước.",
+        "en": "A July 13, 2026 Ministry notice confirms 1345 then option 1 for foreign-resident rights reports, operating since May 27. Issues include unpaid wages, violence, harassment, passport confiscation and forced labor. Referrals depend on the issue; a report does not guarantee a remedy."
+      },
+      "tags": "1345 1번 인권침해 임금체불 여권압수 계절근로 상담 신고"
+    },
+    {
+      "id": "labor-interpreters",
+      "title": "외국인근로자를 위한 통역지원 서비스 현황",
+      "publisher": "고용노동부 외국인력담당관",
+      "publishedAt": "2024-05-08",
+      "url": "https://www.moel.go.kr/policy/policydata/view.do?bbs_seq=20240500363",
+      "kind": "guide",
+      "locator": "게시문 본문·첨부명 / 첨부 연락처 전문 미수집",
+      "checkedAt": "2026-11-22",
+      "summary": {
+        "ko": "고용노동부는 외국인근로자 통역지원 연락망 자료를 공개했다. 첨부명에 2024년12월 기준이 표시되어 있어 현재 배치·지원언어·전화번호는 재확인해야 한다. 게시문 담당자 번호를 일반 상담 콜센터로 사용하지 않는다.",
+        "vi": "Bộ Lao động công bố danh bạ hỗ trợ phiên dịch cho lao động nước ngoài, với tệp ghi mốc tháng 12-2024. Nhân sự, ngôn ngữ và số liên hệ hiện tại phải xác nhận lại; số người phụ trách tài liệu không phải tổng đài tư vấn.",
+        "en": "The Labor Ministry publishes interpreter contact directories, including an attachment labeled December 2024. Current staff, languages and contacts require rechecking. The publication officer is not a public counseling hotline."
+      },
+      "referenceStatus": "historical",
+      "tags": "외국인근로자 노동 통역 연락망 2024 과거자료"
+    },
+    {
+      "id": "happy-guide-2024",
+      "title": "지방자치단체 공무원을 위한 외국인 업무 지침서",
+      "publisher": "법무부·행정안전부 (발행처: 법무부 출입국·외국인정책본부 이민통합과)",
+      "publishedAt": "2024-01",
+      "url": "https://www.immigration.go.kr/bbs/immigration/47/465762/download.do",
+      "kind": "guide",
+      "locator": "PDF 129쪽 / 인쇄 p124 / 판권 2024년1월",
+      "checkedAt": "2026-11-22",
+      "summary": {
+        "ko": "2024년1월 발행 외국인 업무 지침서의 기관 현황에 서천군 HAPPY 외국인지원센터와 근로자 상담·한글교육이 수록되어 있다. 2026년 현재 운영·주소·전화·시간은 확인되지 않아 현행 연락처 카드에는 사용하지 않는다.",
+        "vi": "Sổ tay công vụ tháng 01-2024 có Trung tâm HAPPY Seocheon với tư vấn lao động và tiếng Hàn. Chưa xác nhận hoạt động hoặc liên hệ năm 2026 nên không dùng làm thẻ liên hệ hiện hành.",
+        "en": "The January 2024 government handbook lists Seocheon HAPPY center for worker counseling and Korean education. Current 2026 operation and contacts are unconfirmed, so it is not used as a current contact card."
+      },
+      "referenceStatus": "historical",
+      "tags": "서천 HAPPY 외국인 지원센터 2024 과거 안내 현재 재확인"
+    },
+    {
+      "id": "foreign-worker-helpline",
+      "title": "고용24 고용정책 제도안내: 외국인력 상담센터",
+      "publisher": "고용노동부·한국고용정보원 (서비스 운영 한국산업인력공단)",
+      "publishedAt": null,
+      "url": "https://m.work24.go.kr/cm/c/f/1100/selecSystInfo.do?currentPageNo=1&recordCountPerPage=10&systClId=SC00000340&systId=SI00000363",
+      "kind": "service",
+      "locator": "외국인력 상담센터 / 2026-01-23 수정 안내",
+      "checkedAt": "2026-11-22",
+      "summary": {
+        "ko": "고용24의 2026-01-23 수정 안내는 외국인력상담센터 1577-0071의 외국인근로자·고용주 고용허가제 및 일터 고충 상담과 3자 통역을 설명한다. 연중무휴 09~18시 운영하며 운영시간 외에는 콜백 안내가 있다. 현재 지원언어는 연결 안내를 확인한다.",
+        "vi": "Hướng dẫn Work24 cập nhật 23-01-2026 ghi 1577-0071 tư vấn lao động nước ngoài/chủ sử dụng về EPS, khó khăn tại nơi làm việc và phiên dịch ba bên. Hoạt động mỗi ngày 09:00–18:00, ngoài giờ có hướng dẫn gọi lại. Kiểm tra ngôn ngữ khi kết nối.",
+        "en": "The Work24 guide updated January 23, 2026 lists 1577-0071 for foreign workers and employers on EPS and workplace concerns, with three-party interpretation. Hours are 09:00–18:00 every day, with an after-hours callback process. Check available languages when connecting."
+      },
+      "dateLabel": "2026-01-23 수정 안내",
+      "tags": "1577-0071 외국인력 상담센터 노동 일터 고충 고용허가제 통역 365일"
+    },
+    {
+      "id": "dorm-information-history",
+      "title": "외국인근로자 기숙사 정보 제공에 관한 규정(개정 전문)",
+      "publisher": "고용노동부",
+      "publishedAt": "2021-12-09",
+      "url": "https://www.moel.go.kr/info/lawinfo/instruction/view.do?bbs_seq=20211200651",
+      "kind": "guide",
+      "locator": "고용노동부고시 제2021-92호 게시문",
+      "checkedAt": "2026-11-22",
+      "summary": {
+        "ko": "고용노동부의 2021년 기숙사 정보제공 규정 게시문이다. 이번 수집에서는 게시문과 법적 근거만 확인했으며 첨부 HWP 전문은 읽지 않았다. 연혁 참고용으로 보관하고 확인 항목은 2026년 시설표와 확인한 시행령 판본을 기준으로 구성했다.",
+        "vi": "Đây là bài công bố năm 2021 về thông tin ký túc xá; chưa đọc toàn bộ tệp HWP đính kèm. Chỉ dùng làm lịch sử, còn mục kiểm tra dựa vào mẫu năm 2026 và bản nghị định đã đọc.",
+        "en": "This is the 2021 dormitory-information regulation notice. The attachment was not fully read. It is kept as historical context; checklist details come from the 2026 facility form and reviewed decree version."
+      },
+      "referenceStatus": "historical",
+      "tags": "기숙사 정보제공 고시 연혁 참고자료"
+    },
+    {
+      "id": "family-municipal",
+      "title": "서천군청 가족센터 시설·서비스 안내",
+      "url": "https://www.seocheon.go.kr/kor/sub06_02_01_03.do",
+      "summary": {
+        "ko": "서문로 38, 평일 09~18시 운영. 대표전화·가족상담 연락처와 한국어·통번역·가족 서비스를 안내한다.",
+        "vi": "Thông tin địa chỉ, giờ làm việc, điện thoại và hỗ trợ gia đình, tiếng Hàn, phiên dịch.",
+        "en": "Official location, weekday hours, contacts and family, Korean and interpretation services."
+      },
+      "publisher": "서천군·서천군 가족센터",
+      "kind": "service",
+      "publishedAt": null,
+      "checkedAt": "2026-11-22",
+      "dateLabel": "2026-05-20 최종 수정",
+      "tags": "서천 가족센터 통번역 정착 다문화가족"
+    },
+    {
+      "id": "family-local-contacts",
+      "title": "서천군 가족센터 오시는길·연락처",
+      "url": "https://seocheon.familynet.or.kr/center/lay1/program/S295T315C321/center_info/view.do",
+      "summary": {
+        "ko": "대표 041-953-1911·041-953-3808, 상담 041-952-1910. 서천군가족누리센터 2층.",
+        "vi": "Điện thoại chính 041-953-1911/3808; tư vấn 041-952-1910.",
+        "en": "Main: 041-953-1911/3808; counseling: 041-952-1910."
+      },
+      "publisher": "서천군·서천군 가족센터",
+      "kind": "service",
+      "publishedAt": null,
+      "checkedAt": "2026-11-22",
+      "dateLabel": "상시 기관 안내",
+      "tags": "서천 가족센터 통번역 정착 다문화가족"
+    },
+    {
+      "id": "family-local-team",
+      "title": "서천군 가족센터 다문화가족지원팀 업무",
+      "url": "https://seocheon.familynet.or.kr/center/lay1/program/S295T315C320/center_info/member.do",
+      "summary": {
+        "ko": "다문화가족지원팀에 베트남어 통번역과 외국인주민 맞춤형 한국어교육 담당 업무를 명시한다.",
+        "vi": "Nhóm gia đình đa văn hóa phụ trách phiên dịch tiếng Việt và tiếng Hàn cho cư dân nước ngoài.",
+        "en": "The multicultural-family team lists Vietnamese interpretation and Korean classes for foreign residents."
+      },
+      "publisher": "서천군·서천군 가족센터",
+      "kind": "service",
+      "publishedAt": null,
+      "checkedAt": "2026-11-22",
+      "dateLabel": "상시 기관 안내",
+      "tags": "서천 가족센터 통번역 정착 다문화가족"
+    },
+    {
+      "id": "family-welfare-scope",
+      "title": "서천군 복지포털 다문화가족 지원 대상",
+      "url": "http://welf.seocheon.go.kr/welfare/sub07_02_04.do",
+      "summary": {
+        "ko": "결혼이민자 통번역은 다문화가족 및 관련 공공기관 대상. 공공기관 이용·체류·생활 정보 안내를 지원한다.",
+        "vi": "Phiên dịch cho gia đình đa văn hóa và cơ quan liên quan; hỗ trợ hành chính và sinh hoạt.",
+        "en": "Interpretation is for multicultural families and related public agencies, including administrative and daily-life guidance."
+      },
+      "publisher": "서천군·서천군 가족센터",
+      "kind": "service",
+      "publishedAt": null,
+      "checkedAt": "2026-11-22",
+      "dateLabel": "상시 기관 안내",
+      "tags": "서천 가족센터 통번역 정착 다문화가족"
+    },
+    {
+      "id": "family-local-history",
+      "title": "서천군 가족센터 운영법인·다잡고 사업 선정 이력",
+      "url": "https://seocheon.familynet.or.kr/center/lay1/program/S295T315C317/history/list.do",
+      "summary": {
+        "ko": "2026년 나누리행복마을 위탁 운영과 다이룸 지원사업 선정 이력을 수록. 선정 이력은 현재 모집 공고와 구분한다.",
+        "vi": "Ghi nhận đơn vị vận hành năm 2026 và dự án Da-Job-Go; lịch sử tài trợ không phải đợt tuyển đang mở.",
+        "en": "Records the 2026 nonprofit operator and Da-Job-Go funding selection; selection history is not an open application."
+      },
+      "publisher": "서천군·서천군 가족센터",
+      "kind": "service",
+      "publishedAt": null,
+      "checkedAt": "2026-11-22",
+      "dateLabel": "상시 기관 안내",
+      "tags": "서천 가족센터 통번역 정착 다문화가족"
+    },
+    {
+      "id": "chungnam-labor-guide",
+      "title": "충남노동권익센터 무료 상담·권리구제 이용안내",
+      "publisher": "충청남도노동권익센터",
+      "url": "https://www.cnnodong.net/page/user_guide",
+      "summary": {
+        "ko": "무료 상담은 모든 노동자 대상. 권리구제 비용 지원은 충남 거주·근무자 중 월평균임금 300만원 이하 대상. 상담 1899-6867.",
+        "vi": "Tư vấn miễn phí cho người lao động; hỗ trợ chi phí bảo vệ quyền có điều kiện nơi ở/làm việc và lương.",
+        "en": "Free labor counseling. Representation-cost support has Chungnam residence/work and wage conditions."
+      },
+      "publishedAt": null,
+      "checkedAt": "2026-11-22",
+      "dateLabel": "기관 공식 이용안내",
+      "kind": "service"
+    },
+    {
+      "id": "chungnam-labor-migrant-case",
+      "title": "2026 이주노동자 노동상담 활동",
+      "publisher": "충청남도노동권익센터",
+      "url": "https://www.cnnodong.net/bbs/board1/110125",
+      "summary": {
+        "ko": "센터의 이주노동자 대상 상담 활동 기록.",
+        "vi": "Hoạt động tư vấn cho lao động di cư.",
+        "en": "The center’s migrant-worker counseling activity."
+      },
+      "publishedAt": "2026-04-19",
+      "checkedAt": "2026-11-22",
+      "dateLabel": "2026-04-19",
+      "kind": "service"
+    },
+    {
+      "id": "chungnam-call-center",
+      "title": "충남 통합복지 외국인주민 지원기관 안내",
+      "publisher": "충청남도",
+      "url": "https://www.chungnam.go.kr/welfare/main/contents.do?menuNo=2100053",
+      "summary": {
+        "ko": "외국인주민 통합지원콜센터 1522-1866과 다문화가족 지원을 안내한다.",
+        "vi": "Danh bạ tổng đài hỗ trợ cư dân nước ngoài 1522-1866 và dịch vụ gia đình đa văn hóa.",
+        "en": "Lists the 1522-1866 foreign-resident support line and multicultural-family services."
+      },
+      "publishedAt": null,
+      "checkedAt": "2026-11-22",
+      "dateLabel": "기관 공식 이용안내",
+      "kind": "service"
+    },
+    {
+      "id": "chungnam-119-interpretation",
+      "title": "충남119 외국어 통역·응급신고 안내",
+      "publisher": "충청남도 소방본부",
+      "url": "https://www.chungnam.go.kr/cnportal/media/article/view.do?articleNo=MD0003412636&menuNo=500181",
+      "summary": {
+        "ko": "외국인 응급신고에 3자 통화와 15개 언어 통역, AI 보완체계를 활용한다.",
+        "vi": "Thông dịch cho cuộc gọi khẩn cấp của người nước ngoài bằng gọi ba bên và hệ thống bổ trợ.",
+        "en": "Foreign-language emergency calls use three-way interpretation and a supplementary system."
+      },
+      "publishedAt": "2026-06-18",
+      "checkedAt": "2026-11-22",
+      "dateLabel": "2026-06-18",
+      "kind": "service"
+    },
+    {
+      "id": "seocheon-hope-taxi-guide",
+      "title": "서천군 희망택시 이용 안내",
+      "publisher": "서천군",
+      "url": "https://www.seocheon.go.kr/kor/sub06_07_06.do",
+      "summary": {
+        "ko": "마을별 운행 요일·시간과 승하차 장소 안내.",
+        "vi": "Ngày, giờ và điểm đón trả theo từng thôn.",
+        "en": "Village timetables and pick-up and drop-off points."
+      },
+      "publishedAt": null,
+      "checkedAt": "2026-11-23",
+      "kind": "service"
+    },
+    {
+      "id": "seocheon-hope-taxi-law",
+      "title": "서천군 희망택시 운영 조례",
+      "publisher": "서천군 · 국가법령정보센터",
+      "url": "https://www.law.go.kr/ordinInfoP.do?ordinSeq=2110777",
+      "summary": {
+        "ko": "농어촌버스 미운행 지정마을 주민 대상 탑승비 지원.",
+        "vi": "Hỗ trợ tiền đi taxi cho cư dân các thôn được chỉ định không có xe buýt.",
+        "en": "Subsidized taxi rides for residents of designated villages without bus service."
+      },
+      "publishedAt": null,
+      "checkedAt": "2026-11-23",
+      "kind": "ordinance",
+      "dateLabel": "2026년 2월 20일 시행",
+      "locator": "제2·3조 및 별표 1"
+    },
+    {
+      "id": "seocheon-workplace-korean-ctp",
+      "title": "서천 해양바이오 기업 외국인 근로자 정착 지원",
+      "publisher": "충남테크노파크",
+      "url": "https://www.ctp.or.kr/community/newsdetail.do?seq=2709274",
+      "summary": {
+        "ko": "서천군가족센터의 기업 연계 한국어 교육과 생활문화 적응 지원.",
+        "vi": "Lớp tiếng Hàn liên kết với doanh nghiệp và hỗ trợ thích nghi do Trung tâm Gia đình Seocheon phụ trách.",
+        "en": "Workplace-linked Korean classes and orientation through Seocheon Family Center."
+      },
+      "publishedAt": "2026-06-11",
+      "checkedAt": "2026-11-23",
+      "kind": "service"
+    },
+    {
+      "id": "foreign-worker-medical-aid-guide",
+      "title": "외국인근로자 등 의료지원",
+      "publisher": "보건복지부 · 복지로",
+      "url": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003256",
+      "summary": {
+        "ko": "의료보장을 받기 어려운 외국인근로자 등이 지정병원에서 입원·수술비 지원 신청.",
+        "vi": "Người lao động nước ngoài thuộc diện hỗ trợ nộp đơn xin hỗ trợ viện phí hoặc phẫu thuật tại bệnh viện được chỉ định.",
+        "en": "Eligible foreign workers can request help with hospital or surgical costs at designated hospitals."
+      },
+      "publishedAt": null,
+      "checkedAt": "2026-11-23",
+      "kind": "service"
+    },
+    {
+      "id": "chungnam-foreign-care-info",
+      "title": "충남 외국인주민 의료·보육 지원 안내",
+      "publisher": "충남외국인주민통합지원콜센터 운영기관",
+      "url": "https://www.cnfgc.or.kr/life-info",
+      "summary": {
+        "ko": "외국인 의료지원 지정기관과 충남 어린이집 재원 외국인 자녀 보육료 지원 안내.",
+        "vi": "Thông tin nơi hỗ trợ y tế và trợ cấp học phí nhà trẻ cho trẻ em nước ngoài ở Chungnam.",
+        "en": "Participating medical providers and childcare subsidies for foreign children in Chungnam."
+      },
+      "publishedAt": null,
+      "checkedAt": "2026-11-23",
+      "kind": "service"
+    },
+    {
+      "id": "nhis-foreign-insurance-guide",
+      "title": "외국인 건강보험 자격·보험료 상담",
+      "publisher": "국민건강보험공단",
+      "url": "https://www.nhis.or.kr/static/html/map/map_more_nhis_01.html",
+      "summary": {
+        "ko": "외국인 가입·피부양자·보험료 상담과 033-811-2000 외국어 전화 안내.",
+        "vi": "Tư vấn đăng ký, người phụ thuộc và phí bảo hiểm qua 033-811-2000.",
+        "en": "Foreign-language helpline for coverage, dependent registration and premiums."
+      },
+      "publishedAt": null,
+      "checkedAt": "2026-11-23",
+      "kind": "service"
+    },
+    {
+      "id": "worker-health-center-guide",
+      "title": "근로자건강센터 이용 안내",
+      "publisher": "고용노동부",
+      "url": "https://www.moel.go.kr/news/cardinfo/view.do?bbs_seq=20261100082",
+      "summary": {
+        "ko": "소규모 사업장 노동자를 위한 무료 직업건강 상담 안내.",
+        "vi": "Tư vấn sức khỏe nghề nghiệp miễn phí cho người lao động tại cơ sở nhỏ.",
+        "en": "Free occupational health advice for workers at small workplaces."
+      },
+      "publishedAt": null,
+      "checkedAt": "2026-11-23",
+      "kind": "service"
+    },
+    {
+      "id": "boryeong-worker-health-directory",
+      "title": "충남서부 근로자건강센터 연락처",
+      "publisher": "근로자건강센터 전국 안내",
+      "url": "https://gpwhc.or.kr/page?name=centers",
+      "summary": {
+        "ko": "보령센터 주소와 전화번호가 기재된 전국 근로자건강센터 목록.",
+        "vi": "Danh bạ trung tâm sức khỏe người lao động, gồm địa chỉ và số điện thoại tại Boryeong.",
+        "en": "National worker health center directory with Boryeong contact details."
+      },
+      "publishedAt": null,
+      "checkedAt": "2026-11-23",
+      "kind": "service",
+      "locator": "충남서부 근로자건강센터"
+    },
+    {
+      "id": "immigrant-early-orientation-guide",
+      "title": "이민자 조기적응프로그램 신청 안내",
+      "publisher": "법무부",
+      "url": "https://www.immigration.go.kr/moj/368/subview.do",
+      "summary": {
+        "ko": "최초 입국한 외국인근로자와 계절근로자의 자율 참여 및 사회통합정보망 신청 안내.",
+        "vi": "Lao động nước ngoài và lao động thời vụ mới nhập cảnh có thể tự nguyện đăng ký qua Socinet.",
+        "en": "Newly arrived workers, including seasonal workers, can register voluntarily through Socinet."
+      },
+      "publishedAt": null,
+      "checkedAt": "2026-11-23",
+      "kind": "service"
+    },
+    {
+      "id": "eps-workplace-change-guide",
+      "title": "외국인근로자 사업장 변경 절차",
+      "publisher": "고용노동부 · 고용24",
+      "url": "https://m.work24.go.kr/cm/c/f/1100/selecSystInfo.do?systClId=SC00000339&systCnntId=CI00002290&systId=SI00000446",
+      "summary": {
+        "ko": "비전문취업(E-9) 근로자의 사업장 변경 사유, 신청 절차 및 고용센터 안내.",
+        "vi": "Lý do, thủ tục và nơi nộp đơn xin đổi nơi làm việc của lao động E-9.",
+        "en": "Grounds and procedures for E-9 workers requesting workplace changes."
+      },
+      "publishedAt": null,
+      "checkedAt": "2026-11-23",
+      "kind": "service"
+    },
+    {
+      "id": "boryeong-eps-contact",
+      "title": "보령고용센터 외국인고용 담당 안내",
+      "publisher": "서천고용복지센터",
+      "url": "https://www.work.go.kr/seocheon/newsPlace/notice/noticeDetail.do?articleSeqno=151424&searchKey=&searchType=&searchWord=&subNaviMenuCd=20200",
+      "summary": {
+        "ko": "서천 관할 외국인 고용업무 문의를 위한 보령고용센터 연락처 안내.",
+        "vi": "Liên hệ Trung tâm Việc làm Boryeong về việc làm của lao động nước ngoài ở Seocheon.",
+        "en": "Boryeong Employment Center contact for foreign employment matters in Seocheon."
+      },
+      "publishedAt": null,
+      "checkedAt": "2026-11-23",
+      "kind": "service"
+    },
+    {
+      "id": "chungnam-childcare-budget-2026",
+      "title": "2026년 충남 외국인 자녀 보육료 사업",
+      "publisher": "충청남도 · 충청남도의회",
+      "url": "https://council.chungnam.go.kr/kr/bbs/download.do?bbs_id=action&uid=1EB7C599FBE3DDAC6C06EA88941FBACE",
+      "summary": {
+        "ko": "도내 어린이집에 다니는 0~5세 외국인 자녀의 보육료 지급 기준.",
+        "vi": "Tiêu chí trợ cấp nhà trẻ cho trẻ em nước ngoài 0–5 tuổi học tại Chungnam.",
+        "en": "Childcare subsidy criteria for foreign children aged 0–5 attending daycare in Chungnam."
+      },
+      "publishedAt": null,
+      "checkedAt": "2026-11-23",
+      "kind": "guide",
+      "dateLabel": "2026년 예산안 답변자료",
+      "locator": "9쪽 · 외국인 자녀 보육료 지원"
+    },
+    {
+      "id": "seocheon-citizen-safety-2026-info",
+      "title": "2026년 서천군 군민안전보험",
+      "publisher": "행정안전부 재난보험24 · 서천군",
+      "url": "https://www.ins24.go.kr/safeInsrnc/search/view.do?grntPdBgngDt=2026&orgCd=4580000&upOrgCd=6440000",
+      "summary": {
+        "ko": "등록외국인을 포함한 서천군 주민 자동 가입. 사고 항목별 약관에 따라 보상 청구.",
+        "vi": "Cư dân Seocheon, kể cả người nước ngoài đã đăng ký, được bảo hiểm tự động theo từng hạng mục tai nạn.",
+        "en": "Seocheon residents, including registered foreign residents, are automatically enrolled. Claims depend on the category and policy terms."
+      },
+      "checkedAt": "2026-11-23",
+      "publishedAt": null,
+      "kind": "service"
+    }
+  ],
+  "services": [
+    {
+      "id": "immigration-help",
+      "title": {
+        "ko": "1345 체류·생활행정 상담",
+        "vi": "1345: cư trú và hành chính",
+        "en": "1345 immigration and daily guidance"
+      },
+      "organization": {
+        "ko": "법무부 출입국·외국인정책본부",
+        "vi": "Bộ Tư pháp",
+        "en": "Ministry of Justice"
+      },
+      "topics": [
+        "stay",
+        "language"
+      ],
+      "profiles": [
+        "all"
+      ],
+      "description": {
+        "ko": "체류·출입국 문의와 생활행정, 공공기관 관련 3자 통역 경로를 안내받을 수 있어요.",
+        "vi": "Tư vấn xuất nhập cảnh, cư trú, hành chính và phiên dịch ba bên với cơ quan công.",
+        "en": "Ask about immigration, everyday administration and public-agency interpretation."
+      },
+      "eligibility": {
+        "ko": "국내 체류 외국인 등. 문의 사안과 통역 연결 조건은 상담 시 확인합니다.",
+        "vi": "Người nước ngoài tại Hàn Quốc; xác nhận điều kiện theo nội dung cần hỗ trợ.",
+        "en": "Foreign residents in Korea; the counselor confirms the relevant service conditions."
+      },
+      "phone": "1345",
+      "address": null,
+      "hours": {
+        "ko": "평일 09:00~22:00 · 18시 이후 한국어·영어·중국어만",
+        "vi": "Ngày thường 09:00–22:00; sau 18:00 chỉ Hàn/Anh/Trung",
+        "en": "Weekdays 09:00–22:00; after 18:00 Korean/English/Chinese only"
+      },
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "vi",
+        "th",
+        "id",
+        "mn",
+        "km",
+        "ne",
+        "si"
+      ],
+      "status": "inquiry",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceIds": [
+        "1345"
+      ],
+      "steps": [
+        {
+          "id": "question",
+          "text": {
+            "ko": "문의할 체류·생활 문제를 한 문장으로 정리하기",
+            "vi": "Viết một câu về vấn đề cư trú/sinh hoạt cần hỏi",
+            "en": "Summarize your immigration or daily-life question"
+          }
+        },
+        {
+          "id": "language-time",
+          "text": {
+            "ko": "상담 언어와 전화할 시간 확인하기",
+            "vi": "Kiểm tra ngôn ngữ và giờ gọi",
+            "en": "Check the language and calling time"
+          }
+        },
+        {
+          "id": "call",
+          "text": {
+            "ko": "1345에 전화해 안내에 따라 연결하기",
+            "vi": "Gọi 1345 và làm theo hướng dẫn",
+            "en": "Call 1345 and follow the phone instructions"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rights-help",
+      "title": {
+        "ko": "인권·임금 피해 상담: 1345 → 1번",
+        "vi": "Quyền lợi và nợ lương: 1345 → 1",
+        "en": "Rights and wage concerns: 1345 → 1"
+      },
+      "organization": {
+        "ko": "법무부 외국인 인권침해 신고·상담",
+        "vi": "Bộ Tư pháp: tư vấn quyền lợi",
+        "en": "Ministry of Justice rights-reporting service"
+      },
+      "topics": [
+        "work"
+      ],
+      "profiles": [
+        "all"
+      ],
+      "description": {
+        "ko": "임금체불·폭행·성희롱·여권압수·강제노동 등 사안에 대해 상담하고 관계기관 연계 경로를 확인해요.",
+        "vi": "Tư vấn nợ lương, bạo lực, quấy rối, giữ hộ chiếu hoặc cưỡng bức lao động và cơ quan liên quan.",
+        "en": "Discuss unpaid wages, violence, harassment, passport confiscation or forced labor and ask about the appropriate agency."
+      },
+      "eligibility": {
+        "ko": "외국인 인권침해 상담이 필요한 사람. E-8 계절근로자 등도 공식 안내에 포함됩니다.",
+        "vi": "Người cần tư vấn xâm phạm quyền; thông báo có nêu lao động thời vụ E-8.",
+        "en": "People needing foreign-resident rights counseling; the official notice also includes E-8 seasonal workers."
+      },
+      "phone": "1345",
+      "address": null,
+      "hours": {
+        "ko": "1345 운영시간·언어 조건 확인",
+        "vi": "Kiểm tra giờ và ngôn ngữ của 1345",
+        "en": "Check 1345 hours and language availability"
+      },
+      "languages": [],
+      "status": "inquiry",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceIds": [
+        "1345-rights",
+        "1345"
+      ],
+      "steps": [
+        {
+          "id": "issue",
+          "text": {
+            "ko": "언제·어디서·어떤 일이 있었는지 정리하기",
+            "vi": "Ghi khi nào, ở đâu và chuyện gì đã xảy ra",
+            "en": "Note when, where and what happened"
+          }
+        },
+        {
+          "id": "records",
+          "text": {
+            "ko": "있는 경우 계약서·급여명세·메시지 등 관련 기록 준비하기",
+            "vi": "Chuẩn bị hợp đồng, phiếu lương hoặc tin nhắn nếu có",
+            "en": "Have relevant contracts, payslips or messages ready if available"
+          }
+        },
+        {
+          "id": "call",
+          "text": {
+            "ko": "1345 연결 후 1번으로 상담 경로 확인하기",
+            "vi": "Gọi 1345 rồi bấm 1",
+            "en": "Call 1345, then select option 1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "worker-helpline",
+      "title": {
+        "ko": "1577-0071 일터·고용 상담",
+        "vi": "1577-0071: tư vấn lao động",
+        "en": "1577-0071 workplace support"
+      },
+      "organization": {
+        "ko": "외국인력상담센터",
+        "vi": "Trung tâm tư vấn lao động nước ngoài",
+        "en": "Foreign Workforce Counseling Center"
+      },
+      "topics": [
+        "work",
+        "language"
+      ],
+      "profiles": [
+        "worker"
+      ],
+      "description": {
+        "ko": "고용허가제와 일터 고충을 다국어로 상담하고 3자 통역 이용 방법을 문의해요.",
+        "vi": "Tư vấn đa ngôn ngữ về EPS, khó khăn nơi làm việc và phiên dịch ba bên.",
+        "en": "Ask about EPS, workplace concerns and three-party interpretation."
+      },
+      "eligibility": {
+        "ko": "외국인근로자와 고용주 대상 안내. 개별 체류자격·상담 범위는 연결 시 확인합니다.",
+        "vi": "Hướng dẫn cho lao động nước ngoài và chủ sử dụng; xác nhận phạm vi theo tình huống.",
+        "en": "Official guidance is for foreign workers and employers; confirm the scope for your situation."
+      },
+      "phone": "1577-0071",
+      "address": null,
+      "hours": {
+        "ko": "연중무휴 09:00~18:00",
+        "vi": "Hằng ngày 09:00–18:00",
+        "en": "Every day 09:00–18:00"
+      },
+      "languages": [],
+      "status": "inquiry",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceIds": [
+        "foreign-worker-helpline"
+      ],
+      "steps": [
+        {
+          "id": "issue",
+          "text": {
+            "ko": "고용·임금·일터 문제와 원하는 상담 언어 정리하기",
+            "vi": "Ghi vấn đề việc làm/lương và ngôn ngữ cần dùng",
+            "en": "Note your work or wage concern and preferred language"
+          }
+        },
+        {
+          "id": "call",
+          "text": {
+            "ko": "09~18시에 1577-0071로 상담하거나 콜백 안내 확인하기",
+            "vi": "Gọi 1577-0071 từ 09–18 giờ hoặc kiểm tra gọi lại",
+            "en": "Call 1577-0071 between 09:00 and 18:00 or check callback options"
+          }
+        }
+      ],
+      "note": {
+        "ko": "운영시간 외에는 콜백 안내를 확인하세요.",
+        "vi": "Ngoài giờ, xem hướng dẫn gọi lại.",
+        "en": "Check the callback instructions outside these hours."
+      }
+    },
+    {
+      "id": "local-worker-program",
+      "title": {
+        "ko": "서천 외국인노동자 상담지원사업 확인",
+        "vi": "Hỏi về hỗ trợ lao động tại Seocheon",
+        "en": "Check Seocheon worker-support services"
+      },
+      "organization": {
+        "ko": "서천군·충청남도 지원사업",
+        "vi": "Chương trình Seocheon / Chungnam",
+        "en": "Seocheon / Chungnam support program"
+      },
+      "topics": [
+        "work",
+        "language"
+      ],
+      "profiles": [
+        "worker",
+        "seasonal"
+      ],
+      "description": {
+        "ko": "2026 시행계획에 서천의 노동고충 상담·통번역·한글교실 지원이 있어요. 실제 상담 창구와 운영일을 먼저 확인하세요.",
+        "vi": "Kế hoạch 2026 có tư vấn lao động, phiên dịch và tiếng Hàn tại Seocheon; trước hết xác nhận đầu mối và lịch hoạt động.",
+        "en": "The 2026 plan includes local worker counseling, interpretation and Korean classes. First confirm the actual local contact and schedule."
+      },
+      "eligibility": {
+        "ko": "사업별 지원대상과 실제 센터 운영조건 확인이 필요합니다.",
+        "vi": "Cần xác nhận đối tượng và điều kiện từng dịch vụ.",
+        "en": "Program eligibility and local operating conditions need confirmation."
+      },
+      "phone": "",
+      "address": null,
+      "hours": null,
+      "languages": [],
+      "status": "reference",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceIds": [
+        "cn-plan-2026",
+        "resident-ordinance"
+      ],
+      "steps": [
+        {
+          "id": "local-contact",
+          "text": {
+            "ko": "공식 원문으로 서천 상담사업의 현재 운영기관·전화·예약 방법 확인하기",
+            "vi": "Xác nhận cơ quan, số điện thoại và đặt hẹn hiện tại qua nguồn chính thức",
+            "en": "Use the official source to confirm the local operator, current phone and appointment process"
+          }
+        }
+      ],
+      "note": {
+        "ko": "과거 HAPPY 센터 연락처는 현행 번호 확인이 필요합니다.",
+        "vi": "Cần kiểm tra số liên hệ hiện tại của trung tâm HAPPY.",
+        "en": "Confirm the current HAPPY center number before calling."
+      }
+    },
+    {
+      "id": "seasonal-fisheries",
+      "title": {
+        "ko": "어업 계절근로 담당부서 문의",
+        "vi": "Hỏi đầu mối lao động thời vụ thủy sản",
+        "en": "Fisheries seasonal-work inquiries"
+      },
+      "organization": {
+        "ko": "서천군 수산자원과",
+        "vi": "Phòng tài nguyên thủy sản Seocheon",
+        "en": "Seocheon Fisheries Resources Department"
+      },
+      "topics": [
+        "work",
+        "housing",
+        "language"
+      ],
+      "profiles": [
+        "seasonal"
+      ],
+      "description": {
+        "ko": "멸치건조·마른김건조·김양식 계절근로의 담당부서에 입국·교육·숙소·통역 문의 경로를 확인해요.",
+        "vi": "Hỏi đầu mối nhập cảnh, đào tạo, chỗ ở và phiên dịch cho lao động thời vụ thủy sản.",
+        "en": "Ask the responsible fisheries department about arrival, education, accommodation and interpretation contacts."
+      },
+      "eligibility": {
+        "ko": "서천 어업 계절근로 관련 문의. 농업 공공형 운영과 구분합니다.",
+        "vi": "Câu hỏi về thời vụ thủy sản Seocheon; khác chương trình nông nghiệp công.",
+        "en": "For Seocheon fisheries seasonal-work questions, distinct from public agricultural work."
+      },
+      "phone": "041-950-4414",
+      "address": null,
+      "hours": null,
+      "languages": [],
+      "status": "inquiry",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceIds": [
+        "seasonal-ordinance",
+        "cn-plan-2026"
+      ],
+      "steps": [
+        {
+          "id": "sector",
+          "text": {
+            "ko": "어업 계절근로인지와 고용주·담당자 연락처 확인하기",
+            "vi": "Xác nhận loại thời vụ thủy sản và liên hệ chủ sử dụng",
+            "en": "Confirm the fisheries program and employer contact"
+          }
+        },
+        {
+          "id": "arrival",
+          "text": {
+            "ko": "입국 인솔·사전교육·숙소 확인 일정 문의하기",
+            "vi": "Hỏi lịch đón nhập cảnh, đào tạo và kiểm tra chỗ ở",
+            "en": "Ask about arrival assistance, training and accommodation checks"
+          }
+        },
+        {
+          "id": "language",
+          "text": {
+            "ko": "통역이 필요한 언어와 연락 가능한 시간 전달하기",
+            "vi": "Nêu ngôn ngữ cần phiên dịch và giờ có thể liên hệ",
+            "en": "State the language you need and when you can be contacted"
+          }
+        }
+      ]
+    },
+    {
+      "id": "seasonal-agriculture",
+      "title": {
+        "ko": "농업 공공형 운영기관 확인",
+        "vi": "Xác nhận đơn vị thời vụ nông nghiệp",
+        "en": "Check the public agricultural operator"
+      },
+      "organization": {
+        "ko": "2026 운영농협 선정: 동서천농협",
+        "vi": "Đơn vị được chọn 2026: Dongseocheon Nonghyup",
+        "en": "Selected 2026 operator: Dongseocheon Nonghyup"
+      },
+      "topics": [
+        "work",
+        "housing"
+      ],
+      "profiles": [
+        "seasonal"
+      ],
+      "description": {
+        "ko": "2026 공식 명단에서 서천 동서천농협을 확인할 수 있어요. 근로·숙소·운송 운영조건은 해당 운영기관에 확인해야 해요.",
+        "vi": "Danh sách 2026 có Dongseocheon Nonghyup; điều kiện làm việc, chỗ ở và di chuyển cần hỏi đơn vị vận hành.",
+        "en": "Dongseocheon Nonghyup is listed for 2026. Ask the operator about work, housing and transport arrangements."
+      },
+      "eligibility": {
+        "ko": "선정 명단 안내이며 개인 구인공고나 현재 모집 안내가 아닙니다.",
+        "vi": "Chỉ là danh sách được chọn, không phải thông báo đang tuyển.",
+        "en": "An operator-selection record, not a current recruitment notice."
+      },
+      "phone": "",
+      "address": null,
+      "hours": null,
+      "languages": [],
+      "status": "reference",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceIds": [
+        "mafra-coops-2026"
+      ],
+      "steps": [
+        {
+          "id": "operator",
+          "text": {
+            "ko": "동서천농협의 현재 공공형 운영 여부와 문의처 확인하기",
+            "vi": "Xác nhận hoạt động hiện tại và đầu mối Dongseocheon Nonghyup",
+            "en": "Confirm Dongseocheon Nonghyup’s current operation and inquiry contact"
+          }
+        },
+        {
+          "id": "conditions",
+          "text": {
+            "ko": "근로 일정·숙소비·운송과 통역 조건 문의하기",
+            "vi": "Hỏi lịch làm, phí chỗ ở, di chuyển và phiên dịch",
+            "en": "Ask about work dates, accommodation costs, transport and interpretation"
+          }
+        }
+      ]
+    },
+    {
+      "id": "family-help",
+      "title": {
+        "ko": "가족상담·정착 프로그램 문의",
+        "vi": "Tư vấn gia đình và ổn định cuộc sống",
+        "en": "Family counseling and settlement inquiries"
+      },
+      "organization": {
+        "ko": "서천군 가족센터",
+        "vi": "Trung tâm Gia đình Seocheon",
+        "en": "Seocheon Family Center"
+      },
+      "topics": [
+        "family"
+      ],
+      "profiles": [
+        "all"
+      ],
+      "description": {
+        "ko": "가족 관계·부모자녀·생활 적응 등 상담 목적을 설명하고 이용 가능한 프로그램을 문의해요.",
+        "vi": "Nêu nhu cầu về quan hệ gia đình, cha mẹ–con cái hoặc thích nghi cuộc sống và hỏi chương trình phù hợp.",
+        "en": "Describe your family or settlement question and ask which programs are available."
+      },
+      "eligibility": {
+        "ko": "가족 형태와 프로그램별 대상이 다릅니다. 외국인근로자도 필요한 가족 지원의 이용 가능 여부를 직접 확인할 수 있어요.",
+        "vi": "Điều kiện tùy kiểu gia đình và chương trình; người lao động cũng có thể hỏi về hỗ trợ gia đình phù hợp.",
+        "en": "Eligibility depends on the program. Foreign workers can also inquire about relevant family support."
+      },
+      "phone": "041-953-1911",
+      "address": {
+        "ko": "서천군 서천읍 서문로 38 가족누리센터 2층",
+        "vi": "Tầng 2 Family Nuri Center, 38 Seomun-ro, Seocheon-eup",
+        "en": "2F Family Nuri Center, 38 Seomun-ro, Seocheon-eup"
+      },
+      "hours": {
+        "ko": "평일 09:00~18:00 · 프로그램별 야간·주말 운영",
+        "vi": "Ngày thường 09:00–18:00; một số chương trình buổi tối/cuối tuần",
+        "en": "Weekdays 09:00–18:00; some programs run evenings or weekends"
+      },
+      "languages": [],
+      "status": "inquiry",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceIds": [
+        "family-guide",
+        "family-scope",
+        "family-municipal",
+        "family-local-contacts"
+      ],
+      "steps": [
+        {
+          "id": "scope",
+          "text": {
+            "ko": "상담 목적과 프로그램별 대상·이용료·예약 방법 확인하기",
+            "vi": "Xác nhận mục đích, đối tượng, phí và đặt hẹn",
+            "en": "Confirm the program, eligibility, fees and appointment process"
+          }
+        },
+        {
+          "id": "language",
+          "text": {
+            "ko": "필요 언어·방문 가능 시간과 통역 지원 여부 문의하기",
+            "vi": "Hỏi ngôn ngữ, giờ có thể đến và khả năng phiên dịch",
+            "en": "Ask about your language, visit time and interpretation availability"
+          }
+        }
+      ],
+      "note": {
+        "ko": "임금체불 등 전문 노동상담은 노동 상담기관으로 문의하세요.",
+        "vi": "Nợ lương và vấn đề lao động chuyên môn: hỏi cơ quan tư vấn lao động.",
+        "en": "Use a labor-counseling service for specialist workplace or unpaid-wage concerns."
+      }
+    },
+    {
+      "id": "korean-inquiry",
+      "title": {
+        "ko": "내게 맞는 한국어교실 문의",
+        "vi": "Hỏi lớp tiếng Hàn phù hợp",
+        "en": "Find a suitable Korean class"
+      },
+      "organization": {
+        "ko": "서천군 가족센터",
+        "vi": "Trung tâm Gia đình Seocheon",
+        "en": "Seocheon Family Center"
+      },
+      "topics": [
+        "language"
+      ],
+      "profiles": [
+        "all"
+      ],
+      "description": {
+        "ko": "한국어교실의 대상·수준·요일·장소를 확인하고 근무시간과 맞는 과정이 있는지 문의해요.",
+        "vi": "Hỏi đối tượng, trình độ, ngày và địa điểm lớp tiếng Hàn phù hợp giờ làm.",
+        "en": "Ask about eligibility, level, class days and location that fit your work schedule."
+      },
+      "eligibility": {
+        "ko": "모든 외국인근로자의 참여를 보장하지 않습니다. 결혼이민자 전용 과정과 구분해 문의하세요.",
+        "vi": "Không bảo đảm mọi lao động đều được tham gia; phân biệt khóa dành riêng cho người nhập cư kết hôn.",
+        "en": "Participation is not guaranteed for every foreign worker. Distinguish marriage-immigrant-only courses."
+      },
+      "phone": "041-953-1911",
+      "address": null,
+      "hours": null,
+      "languages": [],
+      "status": "inquiry",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceIds": [
+        "family-guide",
+        "family-programs"
+      ],
+      "steps": [
+        {
+          "id": "eligible",
+          "text": {
+            "ko": "현재 열리는 과정의 참여대상과 잔여 자리 확인하기",
+            "vi": "Xác nhận đối tượng và chỗ còn lại của lớp hiện tại",
+            "en": "Confirm current course eligibility and remaining places"
+          }
+        },
+        {
+          "id": "schedule",
+          "text": {
+            "ko": "근무 요일·시간과 수업 장소·이동 방법 대조하기",
+            "vi": "So giờ làm với lịch học, địa điểm và cách di chuyển",
+            "en": "Compare work hours with class times, location and travel"
+          }
+        },
+        {
+          "id": "cost",
+          "text": {
+            "ko": "수업료·준비물·신청 마감일 문의하기",
+            "vi": "Hỏi học phí, đồ cần chuẩn bị và hạn đăng ký",
+            "en": "Ask about fees, materials and the application deadline"
+          }
+        }
+      ],
+      "note": {
+        "ko": "다음 과정 모집 일정은 센터에 문의하세요.",
+        "vi": "Hỏi trung tâm về lịch tuyển sinh khóa tiếp theo.",
+        "en": "Ask the center about the next intake."
+      }
+    },
+    {
+      "id": "marriage-korean-2026",
+      "title": {
+        "ko": "2026 결혼이민자 한국어교육 기록",
+        "vi": "Khóa tiếng Hàn 2026 cho người nhập cư kết hôn",
+        "en": "2026 marriage-immigrant Korean course record"
+      },
+      "organization": {
+        "ko": "서천군 가족센터",
+        "vi": "Trung tâm Gia đình Seocheon",
+        "en": "Seocheon Family Center"
+      },
+      "topics": [
+        "language",
+        "family"
+      ],
+      "profiles": [
+        "family"
+      ],
+      "description": {
+        "ko": "결혼이민자 역량강화지원 과정의 공식 게시 기록입니다. 이 과정의 행사기간은 2026-11-21에 끝났어요.",
+        "vi": "Đây là thông tin chính thức của khóa kết thúc ngày 21-11-2026.",
+        "en": "This official course record has an event end date of 2026-11-21."
+      },
+      "eligibility": {
+        "ko": "결혼이민자 대상 과정. 일반 외국인근로자 대상 과정으로 안내하지 않습니다.",
+        "vi": "Dành cho người nhập cư kết hôn, không coi là khóa chung cho mọi lao động.",
+        "en": "A marriage-immigrant course, not a general foreign-worker course."
+      },
+      "phone": "041-953-1911",
+      "address": null,
+      "hours": null,
+      "languages": [],
+      "status": "closed",
+      "validFrom": "2026-03-09",
+      "validUntil": "2026-11-21",
+      "sourceIds": [
+        "family-programs"
+      ],
+      "steps": [],
+      "note": {
+        "ko": "목록의 신청 종료일은 11월30일로 행사 종료일과 달라요. 새로운 과정은 센터에 별도로 문의하세요.",
+        "vi": "Danh sách ghi hạn đăng ký 30-11 khác ngày kết thúc học; hỏi trung tâm về khóa mới.",
+        "en": "The listed November 30 application deadline differs from the event end. Ask separately about a new course."
+      },
+      "applicationUntil": "2026-11-30"
+    },
+    {
+      "id": "shelter-inquiry",
+      "title": {
+        "ko": "이직 중 임시 숙소 지원조건 확인",
+        "vi": "Xác nhận điều kiện chỗ ở khi đổi việc",
+        "en": "Check temporary shelter conditions between jobs"
+      },
+      "organization": {
+        "ko": "충남 광역 쉼터 운영사업",
+        "vi": "Chương trình nhà tạm trú Chungnam",
+        "en": "Chungnam regional shelter program"
+      },
+      "topics": [
+        "housing",
+        "work"
+      ],
+      "profiles": [
+        "worker"
+      ],
+      "description": {
+        "ko": "계획에 나온 쉼터는 천안·당진에 있어요. 이직 후 숙식이 필요한 고용허가제 근로자 등 지원조건과 실제 입소 경로를 확인해야 해요.",
+        "vi": "Nhà tạm trú trong kế hoạch ở Cheonan và Dangjin; cần xác nhận điều kiện EPS, tìm việc sau đổi việc và cách tiếp nhận.",
+        "en": "The planned shelters are in Cheonan and Dangjin. Check the EPS and post-transfer job-search conditions and actual admission process."
+      },
+      "eligibility": {
+        "ko": "계획상 고용허가제 근로자·구직기간 90일 내 등 조건. 서천 현지 무료 숙소를 보장하지 않습니다.",
+        "vi": "Kế hoạch có điều kiện lao động EPS, trong 90 ngày tìm việc; không bảo đảm chỗ ở miễn phí tại Seocheon.",
+        "en": "Plan conditions include EPS workers within the 90-day job-search period. No free accommodation in Seocheon is guaranteed."
+      },
+      "phone": "1577-0071",
+      "address": null,
+      "hours": {
+        "ko": "문의 경로: 외국인력상담센터 09:00~18:00",
+        "vi": "Đầu mối hỏi: 1577-0071, 09:00–18:00",
+        "en": "Inquiry route: worker helpline, 09:00–18:00"
+      },
+      "languages": [],
+      "status": "reference",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceIds": [
+        "cn-plan-2026",
+        "foreign-worker-helpline"
+      ],
+      "steps": [
+        {
+          "id": "eligibility",
+          "text": {
+            "ko": "현재 체류·고용 상황에 맞는 쉼터 이용조건 문의하기",
+            "vi": "Hỏi điều kiện tạm trú phù hợp tình trạng hiện tại",
+            "en": "Ask about shelter eligibility for your current situation"
+          }
+        },
+        {
+          "id": "capacity",
+          "text": {
+            "ko": "운영기관에 입소 가능일·빈자리·이동 방법 확인하기",
+            "vi": "Xác nhận ngày có thể vào, chỗ trống và di chuyển với đơn vị vận hành",
+            "en": "Confirm admission dates, capacity and travel with the operator"
+          }
+        }
+      ],
+      "note": {
+        "ko": "전화 버튼은 노동상담·연계 경로 문의이며 쉼터 예약전화가 아닙니다. 위치·자격·빈자리·이동은 운영기관 확인이 필요해요.",
+        "vi": "Nút gọi là hỏi tư vấn/chuyển tuyến, không đặt chỗ; xác nhận nơi ở, điều kiện, chỗ trống và di chuyển.",
+        "en": "The call is for counseling and referral, not a shelter reservation. Confirm location, eligibility, capacity and travel with the operator."
+      }
+    },
+    {
+      "id": "family-vietnamese-interpretation",
+      "title": {
+        "ko": "가족센터 베트남어 통·번역",
+        "vi": "Phiên dịch tiếng Việt tại Trung tâm Gia đình",
+        "en": "Family Center Vietnamese interpretation"
+      },
+      "organization": {
+        "ko": "서천군 가족센터",
+        "vi": "Trung tâm Gia đình Seocheon",
+        "en": "Seocheon Family Center"
+      },
+      "topics": [
+        "language",
+        "stay",
+        "family"
+      ],
+      "profiles": [
+        "family"
+      ],
+      "description": {
+        "ko": "다문화가족의 공공기관 이용과 생활 안내를 위한 베트남어 통·번역 담당자 연결.",
+        "vi": "Kết nối phiên dịch tiếng Việt cho thủ tục công và sinh hoạt của gia đình đa văn hóa.",
+        "en": "Vietnamese interpretation for multicultural families using public agencies and daily-life services."
+      },
+      "eligibility": {
+        "ko": "결혼이민자 등 다문화가족 및 관련 공공기관. 일반 근로자 통역은 1577-0071에서 별도 안내.",
+        "vi": "Gia đình đa văn hóa và cơ quan liên quan; lao động khác có thể hỏi 1577-0071.",
+        "en": "Multicultural families and related agencies. Other workers can ask 1577-0071 about labor interpretation."
+      },
+      "phone": "041-953-1911",
+      "address": {
+        "ko": "서천군 서천읍 서문로 38 가족누리센터 2층",
+        "vi": "Tầng 2 Family Nuri Center, 38 Seomun-ro, Seocheon-eup",
+        "en": "2F Family Nuri Center, 38 Seomun-ro, Seocheon-eup"
+      },
+      "hours": {
+        "ko": "평일 09:00~18:00 · 프로그램별 야간·주말 운영",
+        "vi": "Ngày thường 09:00–18:00; một số chương trình buổi tối/cuối tuần",
+        "en": "Weekdays 09:00–18:00; some programs run evenings or weekends"
+      },
+      "languages": [
+        "ko",
+        "vi"
+      ],
+      "status": "inquiry",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceIds": [
+        "family-local-team",
+        "family-welfare-scope",
+        "family-local-contacts"
+      ],
+      "steps": [
+        {
+          "id": "purpose",
+          "text": {
+            "ko": "통역할 업무·언어·방문기관 정리",
+            "vi": "Ghi nội dung, ngôn ngữ và cơ quan cần đến",
+            "en": "Note the task, language and agency"
+          }
+        },
+        {
+          "id": "book",
+          "text": {
+            "ko": "전화로 대상·담당자·예약 시간 확인",
+            "vi": "Gọi xác nhận đối tượng, người phụ trách và lịch",
+            "en": "Call to confirm eligibility, the interpreter and appointment"
+          }
+        }
+      ],
+      "note": {
+        "ko": "다른 언어와 전문 문서 번역은 별도 문의.",
+        "vi": "Hỏi riêng về ngôn ngữ khác và tài liệu chuyên môn.",
+        "en": "Ask separately about other languages and specialist documents."
+      }
+    },
+    {
+      "id": "family-dajobgo-2026",
+      "title": {
+        "ko": "다잡고 마스터 클래스 · 2026 사업 안내",
+        "vi": "Da-Job-Go Master Class · dự án 2026",
+        "en": "Da-Job-Go Master Class · 2026 project"
+      },
+      "organization": {
+        "ko": "서천군 가족센터·동행복지재단",
+        "vi": "Trung tâm Gia đình Seocheon / Quỹ Donghaeng",
+        "en": "Seocheon Family Center / Donghaeng Welfare Foundation"
+      },
+      "topics": [
+        "work",
+        "family"
+      ],
+      "profiles": [
+        "family"
+      ],
+      "description": {
+        "ko": "결혼이민자 취·창업 실무교육 사업. 센터의 2026년 다이룸 지원사업 선정 이력 수록.",
+        "vi": "Đào tạo thực hành việc làm/khởi nghiệp cho người nhập cư kết hôn; dự án được chọn tài trợ năm 2026.",
+        "en": "Practical employment and business training for marriage immigrants, listed in the center’s 2026 funded projects."
+      },
+      "eligibility": {
+        "ko": "결혼이민자 대상 사업. 회차별 모집·수강 조건은 가족센터 안내 적용.",
+        "vi": "Dành cho người nhập cư kết hôn; điều kiện theo thông báo từng đợt.",
+        "en": "For marriage immigrants; course enrollment follows the center’s specific notice."
+      },
+      "phone": "041-953-1911",
+      "address": {
+        "ko": "서천군 서천읍 서문로 38 가족누리센터 2층",
+        "vi": "Tầng 2 Family Nuri Center, 38 Seomun-ro, Seocheon-eup",
+        "en": "2F Family Nuri Center, 38 Seomun-ro, Seocheon-eup"
+      },
+      "hours": {
+        "ko": "평일 09:00~18:00 · 프로그램별 야간·주말 운영",
+        "vi": "Ngày thường 09:00–18:00; một số chương trình buổi tối/cuối tuần",
+        "en": "Weekdays 09:00–18:00; some programs run evenings or weekends"
+      },
+      "languages": [],
+      "status": "reference",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceIds": [
+        "family-local-history",
+        "family-programs",
+        "family-local-contacts"
+      ],
+      "steps": [
+        {
+          "id": "course",
+          "text": {
+            "ko": "다잡고 사업명으로 현재 운영 회차 문의",
+            "vi": "Hỏi đợt hiện tại theo tên Da-Job-Go",
+            "en": "Ask the center about the current Da-Job-Go course"
+          }
+        }
+      ],
+      "note": {
+        "ko": "선정 이력 안내이며 현재 접수 중인 모집 공고가 아님.",
+        "vi": "Đây là lịch sử dự án được chọn, không phải đợt đăng ký đang mở.",
+        "en": "This is a funded-project record, not a currently open enrollment notice."
+      }
+    },
+    {
+      "id": "chungnam-labor-rights",
+      "title": {
+        "ko": "무료 노동상담·권리구제 비용 지원",
+        "vi": "Tư vấn lao động và hỗ trợ bảo vệ quyền",
+        "en": "Free labor counseling and rights support"
+      },
+      "organization": {
+        "ko": "충청남도노동권익센터",
+        "vi": "Trung tâm Quyền lợi Lao động Chungnam",
+        "en": "Chungnam Labor Rights Center"
+      },
+      "topics": [
+        "work"
+      ],
+      "profiles": [
+        "all"
+      ],
+      "description": {
+        "ko": "임금체불·부당해고·산재 등 무료 상담. 요건에 맞는 저임금 노동자의 대리인·절차 비용 지원.",
+        "vi": "Tư vấn nợ lương, sa thải, tai nạn lao động; hỗ trợ đại diện theo điều kiện.",
+        "en": "Free counseling on unpaid wages, dismissal and workplace injury; eligible workers can seek representation-cost support."
+      },
+      "eligibility": {
+        "ko": "상담은 모든 노동자. 비용 지원은 충남 거주 또는 충남 사업장 근무, 월평균임금 300만원 이하.",
+        "vi": "Tư vấn cho mọi lao động. Hỗ trợ chi phí: sống/làm tại Chungnam, lương bình quân không quá 3 triệu won/tháng.",
+        "en": "Counseling: all workers. Cost support: Chungnam residents or workers, average monthly wage at most KRW 3 million."
+      },
+      "phone": "1899-6867",
+      "address": {
+        "ko": "충남 홍성군 홍북읍 청사로174번길 25 성원타워 604호",
+        "vi": "604 Seongwon Tower, 25 Cheongsa-ro 174beon-gil, Hongbuk-eup, Hongseong",
+        "en": "604 Seongwon Tower, 25 Cheongsa-ro 174beon-gil, Hongbuk-eup, Hongseong"
+      },
+      "hours": {
+        "ko": "10:00~17:00 · 점심 12:00~13:00 제외 · 방문 사전예약",
+        "vi": "10:00–17:00, nghỉ 12:00–13:00; đặt hẹn trước khi đến",
+        "en": "10:00–17:00, except 12:00–13:00; visits by appointment"
+      },
+      "languages": [],
+      "status": "inquiry",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceIds": [
+        "chungnam-labor-guide",
+        "chungnam-labor-migrant-case"
+      ],
+      "steps": [
+        {
+          "id": "records",
+          "text": {
+            "ko": "계약서·급여명세·관련 기록 준비",
+            "vi": "Chuẩn bị hợp đồng, phiếu lương và tài liệu",
+            "en": "Prepare contracts, payslips and relevant records"
+          }
+        },
+        {
+          "id": "contact",
+          "text": {
+            "ko": "1899-6867로 상담·통역·권리구제 지원조건 문의",
+            "vi": "Gọi 1899-6867 hỏi tư vấn, phiên dịch và điều kiện hỗ trợ",
+            "en": "Call 1899-6867 about counseling, interpretation and support conditions"
+          }
+        }
+      ],
+      "note": {
+        "ko": "통역이 필요하면 예약할 때 사용할 언어를 알려주세요.",
+        "vi": "Nếu cần phiên dịch, báo ngôn ngữ khi đặt hẹn.",
+        "en": "If you need an interpreter, state your language when booking."
+      }
+    },
+    {
+      "id": "chungnam-resident-call",
+      "title": {
+        "ko": "충남 생활·주거·행정 통역 상담",
+        "vi": "Tư vấn sinh hoạt, nhà ở và hành chính Chungnam",
+        "en": "Chungnam daily-life, housing and administrative guidance"
+      },
+      "organization": {
+        "ko": "충남외국인주민통합지원콜센터",
+        "vi": "Tổng đài hỗ trợ cư dân nước ngoài Chungnam",
+        "en": "Chungnam Foreign Residents Support Call Center"
+      },
+      "topics": [
+        "language",
+        "stay",
+        "housing"
+      ],
+      "profiles": [
+        "all"
+      ],
+      "description": {
+        "ko": "충남 외국인주민의 생활·주거·체류 관련 문의와 기관 연결·통역 상담.",
+        "vi": "Tư vấn sinh hoạt, nhà ở, cư trú và kết nối cơ quan cho cư dân nước ngoài Chungnam.",
+        "en": "Guidance on daily life, housing, residence and agency connections for Chungnam foreign residents."
+      },
+      "eligibility": {
+        "ko": "충남지역 외국인주민 등. 문의 내용과 상담 언어에 따라 연결.",
+        "vi": "Cư dân nước ngoài tại Chungnam; kết nối theo nội dung và ngôn ngữ.",
+        "en": "Foreign residents in Chungnam; routing depends on the issue and language."
+      },
+      "phone": "1522-1866",
+      "address": null,
+      "hours": null,
+      "languages": [],
+      "status": "inquiry",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceIds": [
+        "chungnam-call-center"
+      ],
+      "steps": [
+        {
+          "id": "question",
+          "text": {
+            "ko": "주거·서류 문제와 필요한 언어 정리",
+            "vi": "Ghi vấn đề nhà ở/hồ sơ và ngôn ngữ cần hỗ trợ",
+            "en": "Note your housing or paperwork issue and language"
+          }
+        },
+        {
+          "id": "phone",
+          "text": {
+            "ko": "1522-1866으로 상담·연계 요청",
+            "vi": "Gọi 1522-1866 yêu cầu tư vấn và kết nối",
+            "en": "Call 1522-1866 for guidance and referral"
+          }
+        }
+      ]
+    },
+    {
+      "id": "chungnam-119-language",
+      "title": {
+        "ko": "119 응급신고 외국어 통역",
+        "vi": "Phiên dịch cuộc gọi khẩn cấp 119",
+        "en": "119 emergency-call interpretation"
+      },
+      "organization": {
+        "ko": "충청남도 소방본부 119상황실",
+        "vi": "Trung tâm 119 Chungnam",
+        "en": "Chungnam Fire Headquarters 119 dispatch"
+      },
+      "topics": [
+        "safety"
+      ],
+      "profiles": [
+        "all"
+      ],
+      "description": {
+        "ko": "화재·구급·구조 상황에서 외국어 통역을 연결하는 응급신고 서비스.",
+        "vi": "Phiên dịch khi báo cháy, cấp cứu hoặc cứu hộ.",
+        "en": "Foreign-language interpretation for fire, ambulance and rescue calls."
+      },
+      "eligibility": {
+        "ko": "충남에서 응급상황을 겪는 거주·방문 외국인 등.",
+        "vi": "Người cư trú hoặc đến Chungnam gặp tình huống khẩn cấp.",
+        "en": "Residents or visitors experiencing an emergency in Chungnam."
+      },
+      "phone": "119",
+      "address": null,
+      "hours": {
+        "ko": "24시간 응급신고",
+        "vi": "Báo khẩn cấp 24 giờ",
+        "en": "24-hour emergency reporting"
+      },
+      "languages": [],
+      "status": "inquiry",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceIds": [
+        "chungnam-119-interpretation"
+      ],
+      "steps": [
+        {
+          "id": "location",
+          "text": {
+            "ko": "위치·주소와 화재·구급·구조 상황 전달",
+            "vi": "Nêu vị trí và tình huống cháy/cấp cứu/cứu hộ",
+            "en": "Give your location and the fire, ambulance or rescue situation"
+          }
+        },
+        {
+          "id": "interpretation",
+          "text": {
+            "ko": "필요한 언어를 말하고 상황실 안내에 따르기",
+            "vi": "Nêu ngôn ngữ và làm theo hướng dẫn tổng đài",
+            "en": "State your language and follow the dispatcher’s instructions"
+          }
+        }
+      ],
+      "note": {
+        "ko": "긴급상황 전용. 일반 주거·행정 상담은 1345 또는 1522-1866 이용.",
+        "vi": "Chỉ dùng khi khẩn cấp; nhà ở/hành chính thông thường gọi 1345 hoặc 1522-1866.",
+        "en": "For emergencies only. Use 1345 or 1522-1866 for ordinary housing or administrative guidance."
+      }
+    },
+    {
+      "id": "seocheon-hope-taxi",
+      "title": {
+        "ko": "서천 희망택시",
+        "vi": "Taxi hỗ trợ Seocheon",
+        "en": "Seocheon Hope Taxi"
+      },
+      "organization": {
+        "ko": "서천군 경제진흥과 교통팀",
+        "vi": "Tổ giao thông huyện Seocheon",
+        "en": "Seocheon County Transport Team"
+      },
+      "topics": [
+        "transport",
+        "housing"
+      ],
+      "profiles": [
+        "all"
+      ],
+      "description": {
+        "ko": "버스가 다니지 않는 지정마을에서 마을회관과 읍·면 중심지를 잇는 택시 교통비 지원.",
+        "vi": "Taxi được trợ giá nối các thôn không có xe buýt với trung tâm thị trấn hoặc xã.",
+        "en": "Subsidized taxi rides between designated villages without buses and town or township centers."
+      },
+      "eligibility": {
+        "ko": "조례상 지정마을 주민. 외국인등록 주소로 이용 가능한지 마을대표나 교통팀에 확인.",
+        "vi": "Cư dân thôn được chỉ định. Hỏi trưởng thôn hoặc tổ giao thông nếu dùng địa chỉ đăng ký người nước ngoài.",
+        "en": "Residents of designated villages. Ask the village representative or transport team about using your registered foreign-resident address."
+      },
+      "phone": "041-950-4128",
+      "address": null,
+      "hours": null,
+      "languages": [],
+      "status": "inquiry",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceIds": [
+        "seocheon-hope-taxi-guide",
+        "seocheon-hope-taxi-law"
+      ],
+      "steps": [
+        {
+          "id": "village",
+          "text": {
+            "ko": "주소지 마을의 운행 요일과 승차 장소 확인",
+            "vi": "Xem ngày chạy và điểm đón của thôn",
+            "en": "Check the village's operating days and pick-up point"
+          }
+        }
+      ]
+    },
+    {
+      "id": "seocheon-workplace-korean",
+      "title": {
+        "ko": "일터로 찾아가는 한국어교육",
+        "vi": "Lớp tiếng Hàn tại nơi làm việc",
+        "en": "Korean lessons at work"
+      },
+      "organization": {
+        "ko": "서천군가족센터 · 충남테크노파크",
+        "vi": "Trung tâm Gia đình Seocheon và Chungnam Technopark",
+        "en": "Seocheon Family Center and Chungnam Technopark"
+      },
+      "topics": [
+        "language",
+        "work"
+      ],
+      "profiles": [
+        "worker"
+      ],
+      "description": {
+        "ko": "참여 기업의 외국인근로자가 일터 가까이에서 생활·직장 한국어를 배우는 교육.",
+        "vi": "Học tiếng Hàn dùng trong sinh hoạt và công việc gần nơi làm việc.",
+        "en": "Practical Korean lessons for everyday life and work near participating workplaces."
+      },
+      "eligibility": {
+        "ko": "서천 관내 참여 사업장의 외국인근로자. 다음 과정과 사업장 참여는 가족센터에 문의.",
+        "vi": "Người lao động tại doanh nghiệp tham gia ở Seocheon. Hỏi Trung tâm Gia đình về khóa tiếp theo.",
+        "en": "Foreign workers at participating employers in Seocheon. Ask the family center about the next course."
+      },
+      "phone": "041-953-1911",
+      "address": null,
+      "hours": null,
+      "languages": [],
+      "status": "inquiry",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceIds": [
+        "seocheon-workplace-korean-ctp",
+        "family-local-team"
+      ],
+      "steps": [
+        {
+          "id": "course",
+          "text": {
+            "ko": "사업장 이름을 알려주고 다음 교육 참여 문의",
+            "vi": "Cho biết nơi làm việc và hỏi về khóa tiếp theo",
+            "en": "Give your workplace name and ask about the next course"
+          }
+        }
+      ]
+    },
+    {
+      "id": "foreign-worker-medical-aid",
+      "title": {
+        "ko": "외국인근로자 입원·수술비 지원",
+        "vi": "Hỗ trợ viện phí và phẫu thuật",
+        "en": "Hospital and surgery cost assistance"
+      },
+      "organization": {
+        "ko": "보건복지부 · 사업 수행 의료기관",
+        "vi": "Bộ Y tế và bệnh viện được chỉ định",
+        "en": "Ministry of Health and participating hospitals"
+      },
+      "topics": [
+        "health"
+      ],
+      "profiles": [
+        "worker",
+        "seasonal",
+        "family",
+        "other"
+      ],
+      "description": {
+        "ko": "건강보험·의료급여 등으로 지원받기 어려운 사람의 입원·수술 의료비 지원. 지정 의료기관에서 접수.",
+        "vi": "Hỗ trợ chi phí nhập viện và phẫu thuật cho người không được bảo hiểm hoặc trợ cấp y tế chi trả; nộp hồ sơ tại cơ sở chỉ định.",
+        "en": "Help with hospitalization and surgery costs for people outside standard medical coverage. Apply at a designated provider."
+      },
+      "eligibility": {
+        "ko": "의료보장 적용을 받지 못하는 외국인근로자 등. 지정 의료기관이 대상과 진료 범위를 확인.",
+        "vi": "Người lao động nước ngoài và các đối tượng đủ điều kiện không có bảo hiểm y tế. Bệnh viện xác nhận phạm vi hỗ trợ.",
+        "en": "Uncovered foreign workers and other eligible groups. The designated hospital confirms eligibility and services."
+      },
+      "phone": null,
+      "address": null,
+      "hours": null,
+      "languages": [],
+      "status": "inquiry",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceIds": [
+        "foreign-worker-medical-aid-guide",
+        "chungnam-foreign-care-info"
+      ],
+      "steps": [
+        {
+          "id": "hospital",
+          "text": {
+            "ko": "충남 지정병원을 확인하고 원무·의료사회복지 상담 요청",
+            "vi": "Tìm bệnh viện chỉ định và liên hệ bộ phận tiếp nhận",
+            "en": "Find a designated hospital and contact its admissions or social-work desk"
+          }
+        }
+      ]
+    },
+    {
+      "id": "boryeong-worker-health",
+      "title": {
+        "ko": "보령 근로자건강센터 무료 상담",
+        "vi": "Tư vấn sức khỏe nghề nghiệp miễn phí ở Boryeong",
+        "en": "Free worker health advice in Boryeong"
+      },
+      "organization": {
+        "ko": "충남서부 근로자건강센터",
+        "vi": "Trung tâm Sức khỏe Người lao động Tây Chungnam",
+        "en": "Western Chungnam Workers’ Health Center"
+      },
+      "topics": [
+        "health",
+        "work"
+      ],
+      "profiles": [
+        "worker",
+        "seasonal"
+      ],
+      "description": {
+        "ko": "작업 중 근골격계 부담, 뇌심혈관 위험, 직무 스트레스 등을 무료 상담.",
+        "vi": "Tư vấn miễn phí về đau cơ xương khớp, nguy cơ tim mạch và căng thẳng công việc.",
+        "en": "Free advice on work-related strain, cardiovascular risk and job stress."
+      },
+      "eligibility": {
+        "ko": "소규모 사업장 근로자 우선. 방문 시간과 통역 필요 여부는 예약할 때 전달.",
+        "vi": "Ưu tiên lao động tại cơ sở nhỏ. Báo trước giờ đến và ngôn ngữ cần phiên dịch.",
+        "en": "Priority for workers at small workplaces. State your preferred time and language when booking."
+      },
+      "phone": "041-402-8880",
+      "address": {
+        "ko": "보령시 터미널길 8, 보령버스종합터미널 2층",
+        "vi": "Tầng 2, Bến xe Boryeong, 8 Terminal-gil, Boryeong",
+        "en": "2F Boryeong Bus Terminal, 8 Terminal-gil, Boryeong"
+      },
+      "hours": null,
+      "languages": [],
+      "status": "inquiry",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceIds": [
+        "worker-health-center-guide",
+        "boryeong-worker-health-directory"
+      ],
+      "steps": [
+        {
+          "id": "reserve",
+          "text": {
+            "ko": "전화로 상담 시간과 방문 장소 확인",
+            "vi": "Gọi để hỏi giờ tư vấn và địa điểm",
+            "en": "Call for an appointment and directions"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nhis-foreign-health-counsel",
+      "title": {
+        "ko": "건강보험 외국어 상담",
+        "vi": "Tư vấn bảo hiểm y tế bằng ngoại ngữ",
+        "en": "Health insurance in your language"
+      },
+      "organization": {
+        "ko": "국민건강보험공단",
+        "vi": "Cơ quan Bảo hiểm Y tế Quốc gia",
+        "en": "National Health Insurance Service"
+      },
+      "topics": [
+        "health",
+        "language",
+        "stay"
+      ],
+      "profiles": [
+        "all"
+      ],
+      "description": {
+        "ko": "가입 상태, 직장·지역가입, 가족 피부양자 등록과 보험료를 전화로 상담.",
+        "vi": "Hỏi về tình trạng bảo hiểm, đăng ký, người phụ thuộc và phí qua điện thoại.",
+        "en": "Call about enrollment, coverage status, dependents and premiums."
+      },
+      "eligibility": {
+        "ko": "외국인 건강보험 가입자 또는 가입·피부양자 등록 문의자.",
+        "vi": "Người nước ngoài đã tham gia hoặc muốn hỏi về đăng ký bảo hiểm.",
+        "en": "Foreign residents enrolled in insurance or asking about enrollment or dependents."
+      },
+      "phone": "033-811-2000",
+      "address": null,
+      "hours": null,
+      "languages": [
+        "en",
+        "zh",
+        "vi",
+        "uz"
+      ],
+      "status": "inquiry",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceIds": [
+        "nhis-foreign-insurance-guide"
+      ],
+      "steps": [
+        {
+          "id": "call",
+          "text": {
+            "ko": "상담할 언어와 가입·보험료 문의 내용 전달",
+            "vi": "Chọn ngôn ngữ và nêu vấn đề về đăng ký hoặc phí",
+            "en": "Choose a language and explain your enrollment or premium question"
+          }
+        }
+      ]
+    },
+    {
+      "id": "immigrant-early-orientation",
+      "title": {
+        "ko": "첫 입국 생활·안전 교육",
+        "vi": "Định hướng cuộc sống và an toàn sau nhập cảnh",
+        "en": "First-arrival life and safety orientation"
+      },
+      "organization": {
+        "ko": "법무부 조기적응프로그램",
+        "vi": "Chương trình thích nghi sớm của Bộ Tư pháp",
+        "en": "Ministry of Justice Early Adaptation Program"
+      },
+      "topics": [
+        "stay",
+        "safety"
+      ],
+      "profiles": [
+        "worker",
+        "seasonal",
+        "family",
+        "other"
+      ],
+      "description": {
+        "ko": "생활정보, 기초법, 산업안전 등을 배우는 4시간 공통과정. 사회통합정보망에서 교육 신청.",
+        "vi": "Khóa chung 4 giờ về sinh hoạt, pháp luật cơ bản và an toàn lao động. Đăng ký trên Socinet.",
+        "en": "Four-hour core course on daily life, basic law and workplace safety. Register on Socinet."
+      },
+      "eligibility": {
+        "ko": "최초 입국한 외국인근로자·계절근로자 등 자율 참여 대상.",
+        "vi": "Lao động nước ngoài và lao động thời vụ mới nhập cảnh có thể tự nguyện tham gia.",
+        "en": "First-time arrivals including foreign workers and seasonal workers may participate voluntarily."
+      },
+      "phone": "1345",
+      "address": null,
+      "hours": null,
+      "languages": [],
+      "status": "inquiry",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceIds": [
+        "immigrant-early-orientation-guide"
+      ],
+      "steps": [
+        {
+          "id": "socinet",
+          "text": {
+            "ko": "사회통합정보망에서 참여 가능한 교육장과 날짜 선택",
+            "vi": "Chọn địa điểm và ngày học trên Socinet",
+            "en": "Choose an available venue and date on Socinet"
+          }
+        }
+      ],
+      "accessUrl": "https://www.socinet.go.kr/"
+    },
+    {
+      "id": "eps-workplace-change",
+      "title": {
+        "ko": "E-9 사업장 변경 상담",
+        "vi": "Tư vấn đổi nơi làm việc cho visa E-9",
+        "en": "E-9 workplace transfer guidance"
+      },
+      "organization": {
+        "ko": "고용노동부 보령고용센터",
+        "vi": "Trung tâm Việc làm Boryeong",
+        "en": "Boryeong Employment Center"
+      },
+      "topics": [
+        "work",
+        "housing"
+      ],
+      "profiles": [
+        "worker"
+      ],
+      "description": {
+        "ko": "휴·폐업, 부당한 대우, 위법한 기숙사 제공 등으로 근무를 이어가기 어려울 때 변경 사유와 접수 절차 상담.",
+        "vi": "Hỏi về lý do và thủ tục chuyển nơi làm việc khi doanh nghiệp ngừng hoạt động, đối xử bất công hoặc cấp chỗ ở trái quy định.",
+        "en": "Ask about a workplace transfer if closure, mistreatment or unlawful lodging makes continued employment difficult."
+      },
+      "eligibility": {
+        "ko": "사업장 변경 사유가 있는 비전문취업(E-9) 근로자. 해당 사유와 서류를 고용센터가 확인.",
+        "vi": "Lao động diện E-9 có lý do chuyển nơi làm việc. Trung tâm việc làm kiểm tra lý do và hồ sơ.",
+        "en": "E-9 workers with possible grounds for a transfer. The employment center reviews the reason and documents."
+      },
+      "phone": "041-930-6291",
+      "address": null,
+      "hours": null,
+      "languages": [],
+      "status": "inquiry",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceIds": [
+        "eps-workplace-change-guide",
+        "boryeong-eps-contact"
+      ],
+      "steps": [
+        {
+          "id": "case",
+          "text": {
+            "ko": "변경 사유와 근로계약 정보를 정리해 외국인고용 담당에 문의",
+            "vi": "Chuẩn bị lý do chuyển việc và thông tin hợp đồng rồi liên hệ",
+            "en": "Prepare the reason and employment details before calling"
+          }
+        }
+      ]
+    },
+    {
+      "id": "chungnam-foreign-childcare",
+      "title": {
+        "ko": "외국인 자녀 어린이집 보육료",
+        "vi": "Trợ cấp nhà trẻ cho trẻ em nước ngoài",
+        "en": "Daycare subsidy for foreign children"
+      },
+      "organization": {
+        "ko": "충청남도 · 서천군 보육 담당",
+        "vi": "Tỉnh Chungnam và bộ phận chăm sóc trẻ huyện Seocheon",
+        "en": "Chungnam Province and Seocheon County"
+      },
+      "topics": [
+        "family"
+      ],
+      "profiles": [
+        "worker",
+        "family",
+        "other"
+      ],
+      "description": {
+        "ko": "충남 어린이집에 재원 중인 외국인 아동의 보육료 지원. 공표 기준 월 28만 원.",
+        "vi": "Hỗ trợ học phí nhà trẻ cho trẻ nước ngoài ở Chungnam. Mức công bố: 280.000 won mỗi tháng.",
+        "en": "Daycare fee support for eligible foreign children in Chungnam. Published amount: ₩280,000 a month."
+      },
+      "eligibility": {
+        "ko": "충남 거주 90일 이상이며 도내 어린이집에 다니는 0~5세 외국인 아동. 어린이집에 신청 서류 문의.",
+        "vi": "Trẻ nước ngoài 0–5 tuổi đã cư trú ở Chungnam ít nhất 90 ngày và đang học nhà trẻ trong tỉnh. Hỏi nhà trẻ về hồ sơ.",
+        "en": "Foreign children aged 0–5 who have lived in Chungnam for at least 90 days and attend daycare in the province. Ask their daycare about documents."
+      },
+      "phone": null,
+      "address": null,
+      "hours": null,
+      "languages": [],
+      "status": "inquiry",
+      "validFrom": null,
+      "validUntil": null,
+      "sourceIds": [
+        "chungnam-foreign-care-info",
+        "chungnam-childcare-budget-2026"
+      ],
+      "steps": [
+        {
+          "id": "daycare",
+          "text": {
+            "ko": "재원 어린이집에 보육료 지원과 서류 문의",
+            "vi": "Hỏi nhà trẻ về hỗ trợ và hồ sơ",
+            "en": "Ask your child's daycare about the subsidy and documents"
+          }
+        }
+      ]
+    },
+    {
+      "id": "seocheon-citizen-safety-2026",
+      "title": {
+        "ko": "서천군 군민안전보험",
+        "vi": "Bảo hiểm an toàn huyện Seocheon",
+        "en": "Seocheon citizen safety insurance"
+      },
+      "organization": {
+        "ko": "서천군 · 한국지방재정공제회",
+        "vi": "Huyện Seocheon và Hiệp hội Tài chính Địa phương",
+        "en": "Seocheon County and Korea Local Finance Association"
+      },
+      "topics": [
+        "safety",
+        "transport"
+      ],
+      "profiles": [
+        "all"
+      ],
+      "description": {
+        "ko": "대중교통·농기계 사고 등 보험에서 정한 사고로 사망·후유장해가 발생하면 보상 청구.",
+        "vi": "Có thể yêu cầu bồi thường khi tử vong hoặc thương tật vĩnh viễn do tai nạn thuộc phạm vi bảo hiểm, như giao thông công cộng hoặc máy nông nghiệp.",
+        "en": "Claim covered benefits for death or permanent disability from qualifying accidents, including public transport and farm machinery."
+      },
+      "eligibility": {
+        "ko": "서천군 주민과 서천군에 등록된 외국인은 자동 가입. 사고별 보장 항목은 공제회에 확인.",
+        "vi": "Cư dân Seocheon và người nước ngoài đăng ký tại huyện được bảo hiểm tự động. Hỏi cơ quan bảo hiểm về trường hợp cụ thể.",
+        "en": "Seocheon residents, including registered foreign residents, are enrolled automatically. Confirm the covered category with the insurer."
+      },
+      "phone": "1577-5939",
+      "address": null,
+      "hours": null,
+      "languages": [],
+      "status": "inquiry",
+      "validFrom": "2026-06-13",
+      "validUntil": "2027-06-12",
+      "sourceIds": [
+        "seocheon-citizen-safety-2026-info"
+      ],
+      "steps": [
+        {
+          "id": "claim",
+          "text": {
+            "ko": "사고 날짜와 유형을 알리고 청구 서류 확인",
+            "vi": "Cho biết ngày và loại tai nạn, hỏi giấy tờ yêu cầu",
+            "en": "Give the accident date and type and ask for required claim documents"
+          }
+        }
+      ]
+    }
+  ],
+  "checklists": [
+    {
+      "id": "housing-visit",
+      "title": {
+        "ko": "숙소 방문 전 확인표",
+        "vi": "Kiểm tra chỗ ở trước khi đến",
+        "en": "Before the housing visit"
+      },
+      "topics": [
+        "housing"
+      ],
+      "profiles": [
+        "all"
+      ],
+      "sourceIds": [
+        "dorm-facility-2026",
+        "dorm-law",
+        "seasonal-ordinance"
+      ],
+      "note": {
+        "ko": "사업장 기숙사 자료를 참고한 방문 준비표입니다. 개인 확인 기록이며 일반 임대주택의 법적 적합 인증이 아닙니다.",
+        "vi": "Đây là danh sách chuẩn bị tham khảo từ tài liệu ký túc xá doanh nghiệp, chỉ ghi nhận kiểm tra cá nhân; không phải chứng nhận pháp lý cho nhà thuê.",
+        "en": "A visit preparation guide based on employer-dormitory material. It records personal checks and does not certify the legal suitability of a rental home."
+      },
+      "tasks": [
+        {
+          "id": "documents",
+          "text": {
+            "ko": "주소·건축물 용도·계약서의 거주공간이 일치하는지 질문하기",
+            "vi": "Hỏi địa chỉ, mục đích tòa nhà và không gian trong hợp đồng có khớp không",
+            "en": "Ask whether the address, building use and leased space match"
+          },
+          "sourceIds": [
+            "dorm-facility-2026"
+          ],
+          "kind": "inspection"
+        },
+        {
+          "id": "fire",
+          "text": {
+            "ko": "소화기와 화재감지기를 각각 확인하기",
+            "vi": "Kiểm tra riêng bình chữa cháy và đầu báo cháy",
+            "en": "Check both a fire extinguisher and a smoke/fire detector"
+          },
+          "sourceIds": [
+            "dorm-facility-2026"
+          ],
+          "kind": "inspection"
+        },
+        {
+          "id": "locks",
+          "text": {
+            "ko": "침실·화장실·욕실의 잠금장치 확인하기",
+            "vi": "Kiểm tra khóa phòng ngủ, nhà vệ sinh và phòng tắm",
+            "en": "Check locks on bedrooms, toilets and bathrooms"
+          },
+          "sourceIds": [
+            "dorm-facility-2026",
+            "dorm-law"
+          ],
+          "kind": "inspection"
+        },
+        {
+          "id": "facilities",
+          "text": {
+            "ko": "냉난방·채광·환기·수납과 목욕시설 확인하기",
+            "vi": "Kiểm tra sưởi/làm mát, ánh sáng, thông gió, cất đồ và nơi tắm",
+            "en": "Check heating/cooling, light, ventilation, storage and bathing facilities"
+          },
+          "sourceIds": [
+            "dorm-facility-2026",
+            "dorm-law"
+          ],
+          "kind": "inspection"
+        },
+        {
+          "id": "costs",
+          "text": {
+            "ko": "숙소비·관리비·거주 인원과 계약 조건을 설명받기",
+            "vi": "Hỏi phí chỗ ở, quản lý, số người và điều kiện hợp đồng",
+            "en": "Ask about accommodation costs, bills, occupants and contract terms"
+          },
+          "sourceIds": [
+            "dorm-facility-2026"
+          ],
+          "kind": "inspection"
+        },
+        {
+          "id": "unconfirmed",
+          "text": {
+            "ko": "미확인·보완 필요 항목을 담당자에게 질문하기",
+            "vi": "Hỏi người phụ trách về mục chưa xác nhận hoặc cần bổ sung",
+            "en": "Ask the responsible person about unconfirmed or follow-up items"
+          },
+          "sourceIds": [
+            "seasonal-ordinance"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seasonal-arrival",
+      "title": {
+        "ko": "계절근로 입국·입주 준비",
+        "vi": "Chuẩn bị nhập cảnh và chỗ ở thời vụ",
+        "en": "Seasonal arrival and move-in"
+      },
+      "topics": [
+        "work",
+        "housing",
+        "stay"
+      ],
+      "profiles": [
+        "seasonal"
+      ],
+      "sourceIds": [
+        "seasonal-ordinance",
+        "cn-plan-2026",
+        "mafra-coops-2026"
+      ],
+      "tasks": [
+        {
+          "id": "operator",
+          "text": {
+            "ko": "농업·어업 구분과 담당기관·고용주 연락처 확인하기",
+            "vi": "Xác nhận nông nghiệp/thủy sản và liên hệ cơ quan, chủ sử dụng",
+            "en": "Confirm the agricultural/fisheries operator and employer contact"
+          },
+          "sourceIds": [
+            "seasonal-ordinance",
+            "mafra-coops-2026"
+          ]
+        },
+        {
+          "id": "training",
+          "text": {
+            "ko": "입국 인솔·사전교육·행정 준비 일정을 담당자에게 확인하기",
+            "vi": "Xác nhận lịch đón nhập cảnh, đào tạo và hành chính",
+            "en": "Confirm arrival assistance, training and administrative preparation dates"
+          },
+          "sourceIds": [
+            "seasonal-ordinance"
+          ]
+        },
+        {
+          "id": "interpretation",
+          "text": {
+            "ko": "통역이 필요한 언어와 연락 가능한 시간 전달하기",
+            "vi": "Nêu ngôn ngữ cần phiên dịch và giờ có thể liên hệ",
+            "en": "State your interpretation language and contact availability"
+          },
+          "sourceIds": [
+            "seasonal-ordinance"
+          ]
+        },
+        {
+          "id": "home",
+          "text": {
+            "ko": "실제 숙소 주소·입주일·숙소비·점검 상태 확인하기",
+            "vi": "Xác nhận địa chỉ, ngày vào, chi phí và tình trạng kiểm tra chỗ ở",
+            "en": "Confirm the actual address, move-in date, costs and inspection status"
+          },
+          "sourceIds": [
+            "seasonal-ordinance"
+          ]
+        },
+        {
+          "id": "commute",
+          "text": {
+            "ko": "왕복 승차 위치·운행 요일·시각과 잔업 때 귀가 방법 문의하기",
+            "vi": "Hỏi điểm đón hai chiều, ngày/giờ chạy và về nhà khi tăng ca",
+            "en": "Ask about pickup points, operating days/times and travel after overtime"
+          },
+          "sourceIds": [
+            "cn-plan-2026",
+            "mafra-coops-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "work-counseling",
+      "title": {
+        "ko": "노동·권리 상담 준비",
+        "vi": "Chuẩn bị tư vấn lao động và quyền lợi",
+        "en": "Prepare for work and rights counseling"
+      },
+      "topics": [
+        "work"
+      ],
+      "profiles": [
+        "worker",
+        "seasonal"
+      ],
+      "sourceIds": [
+        "1345-rights",
+        "foreign-worker-helpline"
+      ],
+      "tasks": [
+        {
+          "id": "facts",
+          "text": {
+            "ko": "문제가 생긴 때·장소·상황과 물어볼 내용을 정리하기",
+            "vi": "Ghi thời gian, địa điểm, tình huống và câu hỏi",
+            "en": "Summarize when, where, what happened and what you want to ask"
+          },
+          "sourceIds": [
+            "1345-rights"
+          ]
+        },
+        {
+          "id": "records",
+          "text": {
+            "ko": "있는 경우 계약서·급여명세·메시지 등 참고 기록 준비하기",
+            "vi": "Chuẩn bị hợp đồng, phiếu lương hoặc tin nhắn nếu có",
+            "en": "Have contracts, payslips or messages ready if available"
+          },
+          "sourceIds": [
+            "1345-rights"
+          ]
+        },
+        {
+          "id": "route",
+          "text": {
+            "ko": "상담 언어·시간을 확인하고 1345 또는 일터 상담 경로 선택하기",
+            "vi": "Kiểm tra ngôn ngữ, giờ và chọn 1345 hoặc đầu mối lao động",
+            "en": "Check language and hours, then choose 1345 or the workplace counseling route"
+          },
+          "sourceIds": [
+            "1345-rights",
+            "foreign-worker-helpline"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "language-class",
+      "title": {
+        "ko": "한국어교육 문의 준비",
+        "vi": "Chuẩn bị hỏi lớp tiếng Hàn",
+        "en": "Prepare a Korean-class inquiry"
+      },
+      "topics": [
+        "language"
+      ],
+      "profiles": [
+        "all"
+      ],
+      "sourceIds": [
+        "family-guide",
+        "family-programs"
+      ],
+      "tasks": [
+        {
+          "id": "target",
+          "text": {
+            "ko": "일반 외국인근로자·결혼이민자 등 과정별 참여대상 확인하기",
+            "vi": "Xác nhận đối tượng từng khóa: lao động hoặc người nhập cư kết hôn",
+            "en": "Check each course’s target group, such as workers or marriage immigrants"
+          },
+          "sourceIds": [
+            "family-programs"
+          ]
+        },
+        {
+          "id": "dates",
+          "text": {
+            "ko": "수업기간과 신청기간을 나눠 현재 접수 가능 여부 문의하기",
+            "vi": "Hỏi riêng thời gian học và đăng ký để xác nhận còn nhận không",
+            "en": "Check event and application dates separately and ask if enrollment is possible"
+          },
+          "sourceIds": [
+            "family-programs"
+          ]
+        },
+        {
+          "id": "fit",
+          "text": {
+            "ko": "근무시간·수업장소·수업료·이동 방법을 함께 확인하기",
+            "vi": "Kiểm tra giờ làm, địa điểm, học phí và cách di chuyển",
+            "en": "Check work hours, class location, fees and travel together"
+          },
+          "sourceIds": [
+            "family-guide",
+            "family-programs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "administration",
+      "title": {
+        "ko": "체류·생활행정 상담 준비",
+        "vi": "Chuẩn bị tư vấn cư trú/hành chính",
+        "en": "Prepare an administrative inquiry"
+      },
+      "topics": [
+        "stay"
+      ],
+      "profiles": [
+        "all"
+      ],
+      "sourceIds": [
+        "1345"
+      ],
+      "tasks": [
+        {
+          "id": "question",
+          "text": {
+            "ko": "문의할 행정 절차와 현재 진행 상황 정리하기",
+            "vi": "Ghi thủ tục cần hỏi và tình trạng hiện tại",
+            "en": "Summarize the procedure and your current situation"
+          },
+          "sourceIds": [
+            "1345"
+          ]
+        },
+        {
+          "id": "language",
+          "text": {
+            "ko": "필요 언어와 1345 상담시간 확인하기",
+            "vi": "Kiểm tra ngôn ngữ cần dùng và giờ 1345",
+            "en": "Check your preferred language and 1345 calling hours"
+          },
+          "sourceIds": [
+            "1345"
+          ]
+        },
+        {
+          "id": "requirements",
+          "text": {
+            "ko": "상담원에게 필요한 서류·관할기관·방문 또는 온라인 경로 문의하기",
+            "vi": "Hỏi giấy tờ, cơ quan phụ trách và cách đến hoặc trực tuyến",
+            "en": "Ask the counselor about documents, the responsible agency and visit/online options"
+          },
+          "sourceIds": [
+            "1345"
+          ]
+        }
+      ]
+    }
+  ]
+}

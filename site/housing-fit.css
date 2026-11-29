@@ -1,0 +1,478 @@
+.housing-fit-page .search-mode-tabs {
+  margin-bottom: 0;
+}
+
+.housing-fit-layout {
+  display: grid;
+  grid-template-columns: minmax(20rem, 24rem) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1rem, 2.5vw, 2rem);
+  margin-top: 1.25rem;
+}
+
+.housing-fit-layout > *,
+.housing-fit-field,
+.housing-fit-card-heading > div {
+  min-width: 0;
+}
+
+.housing-fit-form,
+.housing-fit-card {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: clamp(.95rem, 2vw, 1.3rem);
+  background: #fff;
+}
+
+.housing-fit-form h2,
+.housing-fit-results-heading h2,
+.housing-fit-compare-header h2 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1.12rem;
+  line-height: 1.35;
+}
+
+.housing-fit-presets,
+.housing-fit-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .55rem .65rem;
+}
+
+.housing-fit-presets {
+  margin-bottom: 1.25rem;
+}
+
+.housing-fit-presets .button {
+  border: 1px solid var(--line);
+  background: var(--surface-wash);
+  justify-content: center;
+  padding: .4rem .55rem;
+  text-align: center;
+  font-size: .8rem;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.housing-fit-presets .button:hover,
+.housing-fit-presets .button[aria-pressed="true"] {
+  border-color: #a1b9e9;
+  background: var(--ok-bg);
+  color: var(--accent);
+}
+
+.housing-fit-form h2 + .housing-fit-fields {
+  margin-top: .8rem;
+}
+
+.housing-fit-field {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  align-items: end;
+  gap: .3rem;
+  color: var(--ink);
+  font-size: .82rem;
+  font-weight: 650;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.housing-fit-field :is(input, select) {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: .4rem .55rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-size: .875rem;
+  font-weight: 500;
+}
+
+.housing-fit-needs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .1rem .9rem;
+  min-inline-size: 0;
+  margin: 1rem 0 .85rem;
+  padding: 0;
+  border: 0;
+}
+
+.housing-fit-needs legend,
+.housing-fit-commute summary {
+  color: var(--ink);
+  font-weight: 700;
+  font-size: .88rem;
+}
+
+.housing-fit-needs legend {
+  margin-bottom: .3rem;
+  padding: 0;
+}
+
+.housing-fit-needs label {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  min-height: 35px;
+  color: var(--ink);
+  cursor: pointer;
+  font-size: .81rem;
+  overflow-wrap: anywhere;
+}
+
+.housing-fit-needs input {
+  flex: 0 0 auto;
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+.housing-fit-commute {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.housing-fit-commute summary {
+  min-height: 44px;
+  padding-block: .7rem;
+  cursor: pointer;
+}
+
+.housing-fit-commute summary::marker {
+  color: var(--accent);
+}
+
+.housing-fit-commute[open] {
+  padding-bottom: .85rem;
+}
+
+.housing-fit-work {
+  display: grid;
+  gap: .55rem;
+  margin-bottom: .7rem;
+}
+
+.housing-fit-work .text-link {
+  justify-self: start;
+  padding-block: .35rem;
+}
+
+.housing-fit-work-matches:not([hidden]) {
+  display: grid;
+  max-height: 14rem;
+  overflow-y: auto;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.housing-fit-work-matches button {
+  display: grid;
+  gap: .15rem;
+  min-height: 44px;
+  width: 100%;
+  padding: .55rem .65rem;
+  border: 0;
+  background: #fff;
+  color: var(--ink);
+  text-align: start;
+  cursor: pointer;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.housing-fit-work-matches button + button {
+  border-top: 1px solid var(--line);
+}
+
+.housing-fit-work-matches button:hover,
+.housing-fit-work-matches button:focus-visible {
+  background: var(--ok-bg);
+}
+
+.housing-fit-work-matches small,
+.housing-fit-work-matches p {
+  color: var(--muted);
+  font-size: .78rem;
+}
+
+.housing-fit-work-matches p {
+  margin: 0;
+  padding: .65rem;
+}
+
+.housing-fit-actions,
+.housing-fit-next,
+.housing-fit-compare-header,
+.housing-fit-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .45rem .8rem;
+}
+
+.housing-fit-actions {
+  margin-top: .95rem;
+}
+
+.housing-fit-actions .text-button {
+  min-height: 44px;
+  padding-inline: .35rem;
+}
+
+.housing-fit-results-heading {
+  margin-bottom: .7rem;
+}
+
+.housing-fit-work-summary {
+  margin: .3rem 0 .55rem;
+  color: var(--muted);
+  font-size: .86rem;
+  overflow-wrap: anywhere;
+}
+
+.housing-fit-empty,
+.housing-fit-route-status {
+  margin: 0 0 .75rem;
+  padding: .85rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface-wash);
+  color: var(--muted);
+  font-size: .87rem;
+  line-height: 1.55;
+}
+
+.housing-fit-empty p {
+  margin: 0;
+}
+
+.housing-fit-empty button {
+  margin-top: .5rem;
+}
+
+.housing-fit-results-grid {
+  display: grid;
+  gap: .7rem;
+}
+
+.housing-fit-card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: .65rem;
+}
+
+.housing-fit-card-heading h3 {
+  margin: .3rem 0 0;
+  color: var(--ink);
+  font-size: 1rem;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.housing-fit-card-heading p {
+  margin: .3rem 0 0;
+  color: var(--muted);
+  font-size: .83rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.housing-fit-card-heading .housing-fit-origin {
+  color: var(--ink);
+  font-weight: 650;
+}
+
+.housing-fit-card-heading .housing-compare-toggle {
+  flex-shrink: 0;
+}
+
+.housing-fit-status {
+  display: inline-block;
+  padding: .2rem .45rem;
+  border-radius: 4px;
+  background: var(--surface-wash);
+  color: #485d6d;
+  font-size: .73rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.housing-fit-status[data-fit-tier="matched"] {
+  background: #eaf5ee;
+  color: #246443;
+}
+
+.housing-fit-status[data-fit-tier="conflict"] {
+  background: #fbf0ea;
+  color: #8c4027;
+}
+
+.housing-fit-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .55rem .9rem;
+  margin: .8rem 0 0;
+  padding-top: .75rem;
+  border-top: 1px solid var(--line);
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.housing-fit-facts dt {
+  color: var(--muted);
+  font-size: .77rem;
+}
+
+.housing-fit-facts dd {
+  margin: .15rem 0 0;
+  color: var(--ink);
+  font-size: .83rem;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.housing-fit-facts [data-fit-status="conflict"] dd {
+  color: #8c4027;
+}
+
+.housing-fit-facts [data-fit-status="check"] dd {
+  color: #566878;
+  font-weight: 500;
+}
+
+.housing-fit-checklist {
+  margin: .75rem 0 0;
+  color: var(--muted);
+  font-size: .79rem;
+  line-height: 1.55;
+}
+
+.housing-fit-card-actions {
+  margin-top: .6rem;
+}
+
+.housing-fit-card-actions:empty {
+  display: none;
+}
+
+.housing-fit-card-actions .text-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+}
+
+.housing-fit-more {
+  margin-top: .8rem;
+}
+
+.housing-fit-next {
+  margin-top: .95rem;
+}
+
+.housing-fit-compare {
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+
+.housing-fit-compare-header {
+  justify-content: space-between;
+  margin-bottom: .75rem;
+}
+
+.housing-fit-edit,
+.housing-fit-evidence {
+  margin: .7rem 0;
+}
+
+:is(.housing-fit-edit, .housing-fit-evidence) > summary {
+  width: fit-content;
+  cursor: pointer;
+  padding-block: .45rem;
+  color: var(--ink);
+  font-size: .83rem;
+  font-weight: 700;
+}
+
+.housing-fit-edit .housing-fit-form {
+  width: min(100%, 38rem);
+  margin-top: .4rem;
+}
+
+.housing-fit-evidence dl {
+  display: grid;
+  gap: .45rem;
+  margin: .1rem 0 .2rem;
+  padding: .65rem;
+  border-radius: 6px;
+  background: var(--surface-wash);
+  font-size: .78rem;
+}
+
+.housing-fit-evidence dl > div {
+  display: grid;
+  grid-template-columns: minmax(6.5rem, .9fr) minmax(0, 1fr);
+  gap: .5rem;
+}
+
+.housing-fit-evidence dd {
+  margin: 0;
+}
+
+.housing-fit-evidence dd small {
+  display: block;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.housing-fit-route-status .text-button {
+  margin-inline-start: .5rem;
+}
+
+.housing-fit-compare > p {
+  color: var(--muted);
+  font-size: .85rem;
+}
+
+.housing-fit-compare .housing-fit-results-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+}
+
+:is(.housing-fit-page, .housing-fit-compare) :is(a, button, summary, input, select):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.housing-fit-work-matches button:focus-visible {
+  outline-offset: -2px;
+}
+
+@media (max-width: 820px) {
+  .housing-fit-layout,
+  .housing-fit-compare .housing-fit-results-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .housing-fit-needs label,
+  .housing-fit-card-actions .text-link,
+  .housing-fit-card-heading .housing-compare-toggle {
+    min-height: 44px;
+  }
+
+  .housing-fit-field :is(input, select) {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .housing-fit-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

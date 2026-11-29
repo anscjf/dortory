@@ -1,0 +1,69 @@
+.desk-case-workspace > .staff-case-page { padding-block: 1rem .85rem; }
+.staff-case-actions { display: flex; align-items: center; flex-wrap: wrap; gap: .35rem .8rem; margin-bottom: .55rem; }
+.staff-case-actions .text-link { font-size: .8rem; }
+.staff-case-actions [data-case-next]:empty { display: none; }
+.staff-case-actions .button { min-height: 40px; margin-inline-start: auto; padding: .4rem .65rem; font-size: .75rem; }
+.workspace-panel .staff-case-page .page-heading { align-items: center; margin-bottom: .7rem; }
+.workspace-panel .staff-case-page .page-heading p { margin-top: .2rem; font-size: .8rem; }
+.workspace-panel .staff-case-page .case-summary { grid-template-columns: repeat(4, minmax(0, 1fr)); border-radius: 6px; }
+.staff-case-page .case-summary dt { font-size: .76rem; }
+.staff-case-page .case-summary dd { font-size: .88rem; overflow-wrap: anywhere; }
+.staff-case-page .case-summary small { font-weight: 450; color: var(--muted); }
+.staff-case-tabs { display: flex; align-items: center; flex-wrap: wrap; gap: .25rem .7rem; margin-bottom: .65rem; }
+.desk-case-workspace .staff-case-tabs .case-progress { display: flex; position: static; flex-wrap: wrap; gap: .2rem; margin: 0; padding: 0; background: transparent; }
+.staff-case-tabs .case-progress :is(a, span) { display: flex; align-items: center; min-height: 38px; padding: .32rem .55rem; font-size: .76rem; }
+.staff-case-tabs .case-reference { gap: .7rem; margin: 0; padding-inline: .5rem; font-size: .76rem; }
+.staff-case-tabs .case-reference [aria-current] { font-weight: 700; }
+.case-info-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .55rem; margin-bottom: .65rem; }
+.case-info-heading .button { min-height: 40px; padding-block: .45rem; font-size: .8rem; }
+@media (min-width: 1000px) {
+  .workspace-panel .staff-case-page .info-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.case-management { width: min(1120px, calc(100% - 60px)); margin: 0 auto 1rem; padding: .8rem 1rem; border: 1px solid #dce5f3; border-radius: 8px; background: #fff; color: #405674; }
+.workspace-panel .case-management > h2 { font-size: 1rem; color: #273e56; }
+.case-management-fields { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) minmax(0, .65fr); gap: .7rem; margin-top: .65rem; }
+.case-management-field { min-width: 0; }
+.case-management-field > label, .case-management-assigned > div > label { display: block; margin: 0 0 .25rem; color: #556a86; font-size: .75rem; }
+.case-management-assigned > div { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.case-management-assigned > div > button { border: 0; border-radius: 4px; padding: 2px 5px; margin-top: -3px; background: #eef4ff; color: #6d92c4; font-size: 10px; }
+.case-management-assigned > div > button:hover { background: #e4efff; }
+.case-management-assigned > div > button:disabled { opacity: .45; cursor: not-allowed; }
+.case-management-field > :is(input, select) { display: block; min-width: 0; width: 100%; min-height: 36px; border: 1px solid #dce5f1; border-radius: 5px; background: #fff; color: #667f9e; padding: 8px 10px; font-family: inherit; font-size: 11px; line-height: 1.7; box-shadow: none; }
+.case-management-field > select { padding-right: 24px; }
+.case-management-field > :disabled { opacity: .65; background-color: #f5f8fc; cursor: not-allowed; }
+.case-management-date-shortcuts { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 5px; }
+.case-management-date-shortcuts > button { border: 0; background: transparent; padding: 2px 5px; border-radius: 4px; color: #8ba3c5; font-size: 10px; }
+.case-management-date-shortcuts > button:hover { background: #eff5ff; color: #678ac0; }
+.case-management-date-shortcuts > button:disabled { opacity: .4; cursor: not-allowed; }
+.case-management-action { grid-column: 1 / -1; }
+.case-management-footer { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .4rem; margin-top: .6rem; padding-top: .55rem; border-top: 1px solid #edf2f8; }
+.case-management-footer > p { margin: 0; font-size: 10px; line-height: 1.8; color: #93a6c0; }
+.case-management-footer > p:empty { display: none; }
+.case-management-footer > div { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin-inline-start: auto; }
+.case-management-button { display: inline-flex; align-items: center; justify-content: center; min-height: 34px; padding: 7px 10px; border: 1px solid #dfe7f3; border-radius: 5px; background: #fff; color: #8b9fbd; font-family: inherit; font-size: 10px; line-height: 1.7; }
+.case-management-button:hover { background: #f3f7ff; }
+.case-management-save { background: #426fcd; color: #fff; border-color: #426fcd; }
+.case-management-save:hover { background: #355fb7; border-color: #355fb7; }
+.case-management-button:disabled { opacity: .4; cursor: not-allowed; }
+.case-management-notice, .case-management-error, .case-management-result { margin: 10px 0 0; font-size: 11px; line-height: 1.8; }
+.case-management-notice { color: #8c9fba; }
+.case-management-error { color: #b37e6c; }
+.case-management-result { color: #74a08c; }
+.case-management-notice:empty, .case-management-error:empty, .case-management-result:empty { display: none; }
+.case-management :is(input, select, button, a):focus-visible { outline: 2px solid #91b0e5; outline-offset: 3px; }
+.case-management-notice:focus, .case-management-error:focus, .case-management-result:focus { outline: 2px solid #d6e5fa; outline-offset: 3px; }
+@media (min-width: 1150px) {
+  .case-management-fields { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, .6fr) minmax(0, 1.45fr); }
+  .case-management-action { grid-column: auto; }
+}
+@media (max-width: 760px) {
+  .case-management { width: calc(100% - 32px); padding: .8rem; }
+  .workspace-panel .staff-case-page .case-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .case-management-fields { grid-template-columns: minmax(0, 1fr) minmax(0, .7fr); }
+  .case-management-assigned, .case-management-action { grid-column: 1 / -1; }
+  .case-management-footer > p { flex-basis: 100%; }
+  .case-management-field > :is(input, select) { font-size: 12px; }
+}
+@media print { .case-management { width: 100%; border-color: #dce5f3; }.staff-case-actions, .case-management button, .case-management-footer { display: none; }.case-management-field > :is(input, select) { border: 0; padding: 0; } }
+
+.case-management [hidden] { display: none !important; }

@@ -1,0 +1,125 @@
+.application-workplace {
+  display: grid;
+  gap: 8px;
+  grid-column: 1 / -1;
+  min-width: 0;
+}
+
+.application-workplace [hidden] {
+  display: none;
+}
+
+.application-workplace > label,
+.application-workplace-manual > label {
+  font-size: .9rem;
+  font-weight: 650;
+}
+
+.application-workplace-search {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+}
+
+.application-workplace-search input,
+.application-workplace-manual input {
+  min-width: 0;
+  width: 100%;
+}
+
+.application-workplace-search button {
+  min-width: 52px;
+  padding: 0 12px;
+  border: 1px solid #d2dadd;
+  border-radius: 6px;
+  color: #183e51;
+  background: #f6f9fa;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.application-workplace-results {
+  max-height: 208px;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0;
+  border: 1px solid #dce2e3;
+  border-radius: 6px;
+  list-style: none;
+  background: white;
+}
+
+.application-workplace-results > li {
+  display: grid;
+  gap: 3px;
+  padding: 8px 12px;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+
+.application-workplace-results > li + li {
+  border-top: 1px solid #edf0f0;
+}
+
+.application-workplace-results > li:hover,
+.application-workplace-results > li[aria-selected="true"] {
+  background: #edf5f4;
+}
+
+.application-workplace-results small,
+.application-workplace-message,
+.application-workplace-detail {
+  color: #556468;
+  font-size: .81rem;
+}
+
+.application-workplace-message,
+.application-workplace-chosen p {
+  margin: 0;
+}
+
+.application-workplace-message:empty {
+  display: none;
+}
+
+.application-workplace-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 14px;
+}
+
+.application-workplace-actions button,
+.application-workplace-chosen button {
+  font-size: .83rem;
+  color: #244d62;
+}
+
+.application-workplace-chosen {
+  display: flex;
+  gap: 12px;
+  align-items: start;
+  justify-content: space-between;
+  padding: 8px 12px;
+  border-left: 2px solid #83a7a2;
+  background: #f4f8f7;
+  overflow-wrap: anywhere;
+}
+
+.application-workplace-chosen button {
+  flex-shrink: 0;
+}
+
+.application-workplace-chosen p {
+  margin-top: 2px;
+}
+
+.application-workplace-manual {
+  display: grid;
+  gap: 5px;
+  padding-top: 6px;
+}
+
+.application-workplace-manual label:not(:first-child) {
+  margin-top: 4px;
+}
